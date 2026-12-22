@@ -62,81 +62,16 @@ detail into somewhere you'll love to return to." class="home-sub-heading-wrap ho
 </h2>
 </div>
 <div class="home-project-cms-list">
-<div class="home-project-block home-project-left-line">
-<div class="home-project-collection-list home-project-bottom-line util-hide w-dyn-list">
-<div class="home-project-list w-dyn-items" role="list">
-<div class="home-project-item w-dyn-item" role="listitem">
-<a class="home-project-card w-inline-block" href="/projects/project-elena"><div class="home-project-img-wrap" data-w-id="e3b9185e-bff3-0ed6-bde9-e6a10f2b5e71">
-<img alt="" class="project-img w-dyn-bind-empty" loading="lazy" src="/assets/images/placeholder.svg"/>
-</div>
-<div class="home-project-content-block">
-<div class="home-project-name-text">Project Elena</div>
-</div></a>
-</div>
-</div>
-</div>
-<div class="home-project-collection-list home-project-bottom-line w-dyn-list">
-<div class="home-project-list w-dyn-items" role="list">
-<div class="home-project-item w-dyn-item" role="listitem">
-<a class="home-project-card w-inline-block" href="/projects/the-wine-catcher"><div class="home-project-img-wrap" data-w-id="8fa45ac9-8ad5-9338-6694-c8cfb178797b">
-<img alt="" class="project-img" data-w-id="8fa45ac9-8ad5-9338-6694-c8cfb178797c" loading="lazy" src="/assets/images/wine-catcher-3.png"/>
-</div>
-<div class="home-project-content-block">
-<div class="home-project-name-text">The Wine Catcher</div>
-</div></a>
-</div>
-</div>
-</div>
-<div class="home-project-collection-list home-project-bottom-line w-dyn-list">
-<div class="home-project-list w-dyn-items" role="list">
-<div class="home-project-item w-dyn-item" role="listitem">
-<a class="home-project-card w-inline-block" href="/projects/project-lewa-iwe-kitchen"><div class="home-project-img-wrap" data-w-id="ee19c4e7-89fb-ba16-66e1-d30e2c685d1c">
-<img alt="" class="project-img" data-w-id="ee19c4e7-89fb-ba16-66e1-d30e2c685d1d" loading="lazy" src="/assets/images/project-lewa-kitchen-2.png"/>
-</div>
-<div class="home-project-content-block">
-<div class="home-project-name-text">Project Lewa-Iwe Kitchen</div>
-</div></a>
-</div>
-</div>
-</div>
-</div>
-<div class="home-project-block home-project-right-line">
-<div class="home-project-collection-list home-project-bottom-line util-hide w-dyn-list">
-<div class="home-project-list w-dyn-items" role="list">
-<div class="home-project-item w-dyn-item" role="listitem">
-<a class="home-project-card home-project-name-first w-inline-block" href="/projects/project-lewa-iwe-ii"><div class="home-project-img-wrap" data-w-id="8669f2b1-4713-8d96-1af7-bc4758d99311">
-<img alt="" class="project-img" data-w-id="8669f2b1-4713-8d96-1af7-bc4758d99312" loading="lazy" src="/assets/images/project-lewaii-4.png"/>
-</div>
-<div class="home-project-content-block">
-<div class="home-project-name-text">Project Lewa-Iwe II</div>
-</div></a>
-</div>
-</div>
-</div>
-<div class="home-project-collection-list home-project-bottom-line w-dyn-list">
-<div class="home-project-list w-dyn-items" role="list">
-<div class="home-project-item w-dyn-item" role="listitem">
-<a class="home-project-card home-project-name-first w-inline-block" href="/projects/project-bcl"><div class="home-project-img-wrap" data-w-id="8669f2b1-4713-8d96-1af7-bc4758d9931c">
-<img alt="" class="project-img" data-w-id="8669f2b1-4713-8d96-1af7-bc4758d9931d" loading="lazy" src="/assets/images/b-2.png"/>
-</div>
-<div class="home-project-content-block">
-<div class="home-project-name-text">Project BCL</div>
-</div></a>
-</div>
-</div>
-</div>
-<div class="home-project-collection-list home-project-bottom-line w-dyn-list">
-<div class="home-project-list w-dyn-items" role="list">
-<div class="home-project-item w-dyn-item" role="listitem">
-<a class="home-project-card home-project-name-first w-inline-block" data-w-id="dbc2cc4b-0cfb-32c8-39ee-614f027ff2b7" href="/projects/oakmont-apartments"><div class="home-project-img-wrap" data-w-id="dbc2cc4b-0cfb-32c8-39ee-614f027ff2b8">
-<img alt="" class="project-img" data-w-id="dbc2cc4b-0cfb-32c8-39ee-614f027ff2b9" loading="lazy" src="/assets/images/final-first-1.jpg"/>
-</div>
-<div class="home-project-content-block">
-<div class="home-project-name-text">Oakmont Apartments</div>
-</div></a>
-</div>
-</div>
-</div>
+<div v-for="col in featured" :key="col.side" :class="['home-project-block', `home-project-${col.side}-line`]">
+<HomeProjectCard
+  v-for="item in col.items"
+  :key="item.slug"
+  :project="item.project"
+  :image="item.image"
+  :hidden="item.hidden"
+  :name-first="col.side === 'right'"
+  :ids="item.ids"
+/>
 </div>
 </div>
 </div>
@@ -165,90 +100,23 @@ detail into somewhere you'll love to return to." class="home-sub-heading-wrap ho
 <div class="home-title-outer-wrap"></div>
 </div>
 <div class="home-what-outer-wrap" data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbc4">
-<div class="acc-item w-dropdown" data-delay="0" data-hover="false" data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbc5">
-<div aria-controls="w-dropdown-list-0" aria-expanded="false" aria-haspopup="menu" class="acc-question-block home-top-block w-dropdown-toggle" id="w-dropdown-toggle-0" role="button" tabindex="0">
-<div class="acc-question-inner">
-<h5 class="acc-question-text">
-                        01 — Interior Design
-                      </h5>
-</div>
-<img alt="Faq Plus" class="acc-plus-icon" loading="lazy" src="/assets/images/faq-plus.svg"/>
-</div>
-<nav aria-labelledby="w-dropdown-toggle-0" class="acc-answer-wrap w-dropdown-list" id="w-dropdown-list-0">
-<div class="acc-answer-block">
-<p class="text-body-large text-color-light">
-                        We transform residential and commercial interiors
-                        through cohesive spatial planning, material curation,
-                        and custom furniture selection. From early moodboards to
-                        final styling, every finish, fixture, and lighting
-                        detail is balanced for comfort and daily function.
-                      </p>
-</div>
-</nav>
-</div>
-<div class="acc-item w-dropdown" data-delay="0" data-hover="false" data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbcf">
-<div aria-controls="w-dropdown-list-1" aria-expanded="false" aria-haspopup="menu" class="acc-question-block w-dropdown-toggle" id="w-dropdown-toggle-1" role="button" tabindex="0">
-<div class="acc-question-inner">
-<h5 class="acc-question-text">
-                        02 — Architectural Design
-                      </h5>
-</div>
-<img alt="Faq Plus" class="acc-plus-icon" loading="lazy" src="/assets/images/faq-plus.svg"/>
-</div>
-<nav aria-labelledby="w-dropdown-toggle-1" class="acc-answer-wrap w-dropdown-list" id="w-dropdown-list-1">
-<div class="acc-answer-block">
-<p class="text-body-large text-color-light">
-                        We develop functional layouts, spatial zoning, and
-                        design packages tailored to your site and brief. From
-                        early massing and circulation studies to detailed floor
-                        plans and elevations, we shape spaces built around how
-                        you live or operate.
-                      </p>
-</div>
-</nav>
-</div>
-<div class="acc-item w-dropdown" data-delay="0" data-hover="false" data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbd9">
-<div aria-controls="w-dropdown-list-2" aria-expanded="false" aria-haspopup="menu" class="acc-question-block w-dropdown-toggle" id="w-dropdown-toggle-2" role="button" tabindex="0">
-<div class="acc-question-inner">
-<h5 class="acc-question-text">
-                        03 — 3D Visualization
-                      </h5>
-</div>
-<img alt="Faq Plus" class="acc-plus-icon" loading="lazy" src="/assets/images/faq-plus.svg"/>
-</div>
-<nav aria-labelledby="w-dropdown-toggle-2" class="acc-answer-wrap w-dropdown-list" id="w-dropdown-list-2">
-<div class="acc-answer-block">
-<p class="text-body-large text-color-light">
-                        Experience your space before construction begins through
+<AccordionItem data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbc5" :n="0" home top
+  question="01 — Interior Design"
+  answer="We transform residential and commercial interiors through cohesive spatial planning, material curation, and custom furniture selection. From early moodboards to final styling, every finish, fixture, and lighting detail is balanced for comfort and daily function." />
+<AccordionItem data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbcf" :n="1" home
+  question="02 — Architectural Design"
+  answer="We develop functional layouts, spatial zoning, and design packages tailored to your site and brief. From early massing and circulation studies to detailed floor plans and elevations, we shape spaces built around how you live or operate." />
+<AccordionItem data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbd9" :n="2" home
+  question="03 — 3D Visualization">
+Experience your space before construction begins through
                         photorealistic still renders and immersive walkthroughs.
                         Seeing accurate lighting, textures, and proportions
                         upfront helps you make confident design decisions
                         without costly mid-build changes.<br/>
-</p>
-</div>
-</nav>
-</div>
-<div class="acc-item w-dropdown" data-delay="0" data-hover="false" data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbe4">
-<div aria-controls="w-dropdown-list-3" aria-expanded="false" aria-haspopup="menu" class="acc-question-block w-dropdown-toggle" id="w-dropdown-toggle-3" role="button" tabindex="0">
-<div class="acc-question-inner">
-<h5 class="acc-question-text">
-                        04 — Project Management
-                      </h5>
-</div>
-<img alt="Faq Plus" class="acc-plus-icon" loading="lazy" src="/assets/images/faq-plus.svg"/>
-</div>
-<nav aria-labelledby="w-dropdown-toggle-3" class="acc-answer-wrap w-dropdown-list" id="w-dropdown-list-3">
-<div class="acc-answer-block">
-<p class="text-body-large text-color-light">
-                        We oversee site execution, coordinate artisans and
-                        suppliers, and run regular quality checks from
-                        mobilization to handover. This keeps timelines on track,
-                        budgets controlled, and the built result true to the
-                        approved design.
-                      </p>
-</div>
-</nav>
-</div>
+</AccordionItem>
+<AccordionItem data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbe4" :n="3" home
+  question="04 — Project Management"
+  answer="We oversee site execution, coordinate artisans and suppliers, and run regular quality checks from mobilization to handover. This keeps timelines on track, budgets controlled, and the built result true to the approved design." />
 </div>
 </div>
 </div>
@@ -382,6 +250,7 @@ detail into somewhere you'll love to return to." class="home-sub-heading-wrap ho
 </template>
 
 <script setup lang="ts">
+const featured = useHomeFeatured()
 const metaDef = useDefault('meta')
 
 useSeoMeta({ ...metaDef })

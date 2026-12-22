@@ -160,59 +160,19 @@
             </h2>
 </div>
 <div class="card-grid">
-<div class="shared-card-block">
-<p class="card-num-text">01</p>
-<div>
-<h3 class="card-title-text">Purpose</h3>
-<p class="card-body-text">
-                  Every decision, from floor plan to door handle, has a reason
-                  we can explain.
-                </p>
-</div>
-</div>
-<div class="shared-card-block">
-<p class="card-num-text">02</p>
-<div>
-<h3 class="card-title-text">Practicality</h3>
-<p class="card-body-text">
-                  Beauty has to be buildable, easy to maintain and right for the
-                  budget.
-                </p>
-</div>
-</div>
+<SharedCard num="01" title="Purpose"
+  body="Every decision, from floor plan to door handle, has a reason we can explain." />
+<SharedCard num="02" title="Practicality"
+  body="Beauty has to be buildable, easy to maintain and right for the budget." />
 <div class="img-frame-block img-frame-dark card-img">
 <img alt="Ulo Obi Design Studio, material detail" class="img-fill-block" src="/assets/images/l.jpg"/>
 </div>
-<div class="shared-card-block">
-<p class="card-num-text">03</p>
-<div>
-<h3 class="card-title-text">Detail</h3>
-<p class="card-body-text">
-                  Light, joints, proportions and finishes are where a space
-                  starts to feel complete.
-                </p>
-</div>
-</div>
-<div class="shared-card-block">
-<p class="card-num-text">04</p>
-<div>
-<h3 class="card-title-text">Honesty</h3>
-<p class="card-body-text">
-                  We talk about cost and time openly, and raise concerns before
-                  they become surprises.
-                </p>
-</div>
-</div>
-<div class="shared-card-block">
-<p class="card-num-text">05</p>
-<div>
-<h3 class="card-title-text">Rooted in Nigeria</h3>
-<p class="card-body-text">
-                  We design for Nigerian materials, climate, streets and ways of
-                  living.
-                </p>
-</div>
-</div>
+<SharedCard num="03" title="Detail"
+  body="Light, joints, proportions and finishes are where a space starts to feel complete." />
+<SharedCard num="04" title="Honesty"
+  body="We talk about cost and time openly, and raise concerns before they become surprises." />
+<SharedCard num="05" title="Rooted in Nigeria"
+  body="We design for Nigerian materials, climate, streets and ways of living." />
 </div>
 </div>
 </section>
@@ -223,38 +183,14 @@
 <h2 class="heading-section">You see it before you decide.</h2>
 </div>
 <div class="about-step-list">
-<div class="step-item">
-<p class="step-num-text">01</p>
-<h3 class="step-title-text">Understand</h3>
-<p class="step-body-text">
-                A site visit and a brief session come first, so we understand
-                the space, the budget and the people before anything is drawn.
-              </p>
-</div>
-<div class="step-item">
-<p class="step-num-text">02</p>
-<h3 class="step-title-text">Explore</h3>
-<p class="step-body-text">
-                Concept layouts and material options let you see how the space
-                will work before any decision is made.
-              </p>
-</div>
-<div class="step-item">
-<p class="step-num-text">03</p>
-<h3 class="step-title-text">Design</h3>
-<p class="step-body-text">
-                We adjust with your feedback and talk through cost and timing at
-                every stage.
-              </p>
-</div>
-<div class="step-item">
-<p class="step-num-text">04</p>
-<h3 class="step-title-text">Realize</h3>
-<p class="step-body-text">
-                Concerns are raised early, and we stay with the work until
-                handover.
-              </p>
-</div>
+<StepItem num="01" title="Understand"
+  body="A site visit and a brief session come first, so we understand the space, the budget and the people before anything is drawn." />
+<StepItem num="02" title="Explore"
+  body="Concept layouts and material options let you see how the space will work before any decision is made." />
+<StepItem num="03" title="Design"
+  body="We adjust with your feedback and talk through cost and timing at every stage." />
+<StepItem num="04" title="Realize"
+  body="Concerns are raised early, and we stay with the work until handover." />
 </div>
 <div class="about-duo-block">
 <div class="img-frame-block about-land-block">

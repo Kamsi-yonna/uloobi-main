@@ -1,4 +1,3 @@
-import { projects } from './app/data/projects'
 import process from 'node:process'
 import tailwindcss from '@tailwindcss/vite'
 import * as lodash from 'lodash-es'
@@ -69,8 +68,7 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      // Every project page, so unlinked projects (portfolio page 2) are still generated
-      routes: projects.map(p => `/projects/${p.slug}`),
+      // Project pages are added by modules/sync-cms.mjs
       failOnError: false
     }
   },

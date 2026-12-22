@@ -1,37 +1,5 @@
 [
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d48087fc_b-2.png",
-  "dest": "public/assets/projects/project-bcl/b-2.png"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d4808801_a-2.png",
-  "dest": "public/assets/projects/project-bcl/a-2.png"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d480880c_a-1.png",
-  "dest": "public/assets/projects/project-bcl/a-1.png"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d4808808_Malee-LR_5.png",
-  "dest": "public/assets/projects/project-bcl/malee-lr-5.png"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d4808804_b-1.png",
-  "dest": "public/assets/projects/project-bcl/b-1.png"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b178a9fd1d1279c8d2ff934_final_second_1.jpeg",
-  "dest": "public/assets/projects/oakmont-apartments/final-second-1.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b178a9fd1d1279c8d2ff938_final_first_1.jpeg",
-  "dest": "public/assets/projects/oakmont-apartments/final-first-1.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9aeae56f54a5bda496_project_lewa_kitchen_2.png",
-  "dest": "public/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-2.png"
- },
- {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee99eae56f54a5bda490_project_lewa_kitchen_5.png",
   "dest": "public/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-5.png"
  },
@@ -48,16 +16,16 @@
   "dest": "public/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-1.png"
  },
  {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9aeae56f54a5bda496_project_lewa_kitchen_2.png",
+  "dest": "public/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-2.png"
+ },
+ {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee99eae56f54a5bda48d_project_lewa_kitchen_7.png",
   "dest": "public/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-7.png"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9aeae56f54a5bda499_project_lewa_kitchen_3.png",
   "dest": "public/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-3.png"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9c3db1b80b246f6e66_texas_renovation_5.png",
-  "dest": "public/assets/projects/texas-home-renovation/texas-renovation-5.png"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9b3db1b80b246f6e55_texas_renovation_4.png",
@@ -76,12 +44,12 @@
   "dest": "public/assets/projects/texas-home-renovation/texas-renovation-2.png"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9c3db1b80b246f6e63_texas_renovation_6.png",
-  "dest": "public/assets/projects/texas-home-renovation/texas-renovation-6.png"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9c3db1b80b246f6e66_texas_renovation_5.png",
+  "dest": "public/assets/projects/texas-home-renovation/texas-renovation-5.png"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b274d6d545c294541e52703_wine_catcher_3.png",
-  "dest": "public/assets/projects/the-wine-catcher/wine-catcher-3.png"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9c3db1b80b246f6e63_texas_renovation_6.png",
+  "dest": "public/assets/projects/texas-home-renovation/texas-renovation-6.png"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b274d753c2a1657a51bab10_wine_catcher_1.png",
@@ -92,12 +60,8 @@
   "dest": "public/assets/projects/the-wine-catcher/wine-catcher-2.png"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9d5051b3f2e7cc747d_project-lewaII_4.png",
-  "dest": "public/assets/projects/project-lewa-iwe-ii/project-lewaii-4.png"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9d5051b3f2e7cc7482_project-lewaII_2.png",
-  "dest": "public/assets/projects/project-lewa-iwe-ii/project-lewaii-2.png"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b274d6d545c294541e52703_wine_catcher_3.png",
+  "dest": "public/assets/projects/the-wine-catcher/wine-catcher-3.png"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9d5051b3f2e7cc747a_project-lewaII_1.png",
@@ -108,16 +72,20 @@
   "dest": "public/assets/projects/project-lewa-iwe-ii/project-lewaii-3.png"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3f5_project_lewa-iwe_4.jpeg",
-  "dest": "public/assets/projects/project-lewa-iwe/project-lewa-iwe-4.jpg"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9d5051b3f2e7cc7482_project-lewaII_2.png",
+  "dest": "public/assets/projects/project-lewa-iwe-ii/project-lewaii-2.png"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3ea_project_lewa-iwe_1.jpeg",
-  "dest": "public/assets/projects/project-lewa-iwe/project-lewa-iwe-1.jpg"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9d5051b3f2e7cc747d_project-lewaII_4.png",
+  "dest": "public/assets/projects/project-lewa-iwe-ii/project-lewaii-4.png"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3e6_project_lewa-iwe_2.jpeg",
   "dest": "public/assets/projects/project-lewa-iwe/project-lewa-iwe-2.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3f5_project_lewa-iwe_4.jpeg",
+  "dest": "public/assets/projects/project-lewa-iwe/project-lewa-iwe-4.jpg"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3ed_project_lewa-iwe_6.jpeg",
@@ -126,6 +94,10 @@
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3f1_project_lewa-iwe_3.jpeg",
   "dest": "public/assets/projects/project-lewa-iwe/project-lewa-iwe-3.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3ea_project_lewa-iwe_1.jpeg",
+  "dest": "public/assets/projects/project-lewa-iwe/project-lewa-iwe-1.jpg"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8ee9e6cca54008f7dc3e3_project_lewa-iwe_5.jpeg",
@@ -148,40 +120,20 @@
   "dest": "public/assets/projects/project-elena/scene-4.png"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf81d_villa1.jpeg",
-  "dest": "public/assets/projects/project-rona/villa1.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf819_villa5.jpeg",
-  "dest": "public/assets/projects/project-rona/villa5.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf812_villa4.jpeg",
-  "dest": "public/assets/projects/project-rona/villa4.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf815_villa2.jpeg",
-  "dest": "public/assets/projects/project-rona/villa2.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf80d_villa3.jpeg",
-  "dest": "public/assets/projects/project-rona/villa3.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea15051b3f2e7cc74e0_project_tropicana_3.jpeg",
-  "dest": "public/assets/projects/project-tropicana/project-tropicana-3.jpg"
- },
- {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea15051b3f2e7cc74e9_project_tropicana_1.jpeg",
-  "dest": "public/assets/projects/project-tropicana/project-tropicana-1.jpg"
- },
- {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea15051b3f2e7cc74d0_project_tropicana_4.jpeg",
   "dest": "public/assets/projects/project-tropicana/project-tropicana-4.jpg"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea15051b3f2e7cc74d9_project_tropicana_8.jpeg",
   "dest": "public/assets/projects/project-tropicana/project-tropicana-8.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea15051b3f2e7cc74e9_project_tropicana_1.jpeg",
+  "dest": "public/assets/projects/project-tropicana/project-tropicana-1.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea15051b3f2e7cc74e0_project_tropicana_3.jpeg",
+  "dest": "public/assets/projects/project-tropicana/project-tropicana-3.jpg"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea15051b3f2e7cc74e4_project_tropicana_9.jpeg",
@@ -196,8 +148,40 @@
   "dest": "public/assets/projects/project-tropicana/project-tropicana-5.jpg"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea3129c1c7c8743b345_Project-elan_8.png",
-  "dest": "public/assets/projects/project-elan/project-elan-8.png"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf812_villa4.jpeg",
+  "dest": "public/assets/projects/project-rona/villa4.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf815_villa2.jpeg",
+  "dest": "public/assets/projects/project-rona/villa2.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf80d_villa3.jpeg",
+  "dest": "public/assets/projects/project-rona/villa3.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf81d_villa1.jpeg",
+  "dest": "public/assets/projects/project-rona/villa1.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea07915a34301ebf819_villa5.jpeg",
+  "dest": "public/assets/projects/project-rona/villa5.jpg"
+ },
+ {
+  "url": "https://res.cloudinary.com/hbtdklni/video/upload/v1796700382/villa_animation.mp4",
+  "dest": "public/assets/projects/project-rona/villa-animation.mp4"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea2cf5a56bdc6f64903_1.jpeg",
+  "dest": "public/assets/projects/project-kuch/1.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea2cf5a56bdc6f64907_2.jpeg",
+  "dest": "public/assets/projects/project-kuch/2.jpg"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea2cf5a56bdc6f64915_3.jpeg",
+  "dest": "public/assets/projects/project-kuch/3.jpg"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea4129c1c7c8743b34e_Project-elan_6.png",
@@ -206,6 +190,10 @@
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea4129c1c7c8743b354_Project-elan_5.png",
   "dest": "public/assets/projects/project-elan/project-elan-5.png"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea3129c1c7c8743b345_Project-elan_8.png",
+  "dest": "public/assets/projects/project-elan/project-elan-8.png"
  },
  {
   "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea5129c1c7c8743b383_Project-elan_7.png",
@@ -228,23 +216,35 @@
   "dest": "public/assets/projects/project-elan/project-elan-1.png"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b274c3c26fb7021c37463f4_project%20m4.jpeg",
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea7c154f2a7490859ec_project-m4.jpeg",
   "dest": "public/assets/projects/project-m4/project-m4.jpg"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea2cf5a56bdc6f64915_3.jpeg",
-  "dest": "public/assets/projects/project-kuch/3.jpg"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b178a9fd1d1279c8d2ff934_final_second_1.jpeg",
+  "dest": "public/assets/projects/oakmont-apartments/final-second-1.jpg"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea2cf5a56bdc6f64903_1.jpeg",
-  "dest": "public/assets/projects/project-kuch/1.jpg"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b178a9fd1d1279c8d2ff938_final_first_1.jpeg",
+  "dest": "public/assets/projects/oakmont-apartments/final-first-1.jpg"
  },
  {
-  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6af8eea2cf5a56bdc6f64907_2.jpeg",
-  "dest": "public/assets/projects/project-kuch/2.jpg"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d48087fc_b-2.png",
+  "dest": "public/assets/projects/project-bcl/b-2.png"
  },
  {
-  "url": "https://res.cloudinary.com/hbtdklni/video/upload/v1796700382/villa_animation.mp4",
-  "dest": "public/assets/projects/project-rona/villa-animation.mp4"
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d4808801_a-2.png",
+  "dest": "public/assets/projects/project-bcl/a-2.png"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d480880c_a-1.png",
+  "dest": "public/assets/projects/project-bcl/a-1.png"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d4808808_Malee-LR_5.png",
+  "dest": "public/assets/projects/project-bcl/malee-lr-5.png"
+ },
+ {
+  "url": "https://cdn.prod.website-files.com/6af8ed1fdd30da1efb59363c/6b1de50a17ffa423d4808804_b-1.png",
+  "dest": "public/assets/projects/project-bcl/b-1.png"
  }
 ]

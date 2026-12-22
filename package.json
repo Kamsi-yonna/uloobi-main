@@ -18,7 +18,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "typecheck": "nuxt typecheck",
-    "images": "node scripts/download-project-images.mjs"
+    "sync": "node scripts/sync.mjs"
   },
   "dependencies": {
     "@iconify/vue": "^5.0.6",
