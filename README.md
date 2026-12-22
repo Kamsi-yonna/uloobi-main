@@ -1,186 +1,108 @@
-# Boilerplate v26
+# Ulo Obi Design Studio website
 
-A plain Nuxt 4 starter with login, data fetching, toasts, modals, a data table and demo pages. It is `boilerplate-main` rebuilt on current versions, with the same features and layout.
+The studio's site, moved from Webflow to Nuxt 4 (Vue 3). It is built into plain static files and hosted on Netlify. Needs Node 24 and pnpm (`npm install -g pnpm`).
 
-## Start it
+## What do I run?
 
-You need [Node.js](https://nodejs.org) 24 and pnpm. To install pnpm, run `npm install -g pnpm`.
-
-1. Open this folder in VS Code and open the terminal.
-2. Copy `.env.example`, name the copy `.env`, and set `BASE_URL` to your API address.
-3. Run:
-
-```bash
-pnpm install
-pnpm dev
-```
-
-4. Open <http://localhost:3002>.
-
-The Toasts, Images and Modals demos work straight away. Login, Table and Secret need an API that answers the addresses listed under [API](#api).
-
-## Commands
-
-| Command | What it does |
+| I just... | Run |
 | --- | --- |
-| `pnpm dev` | Clears old build files and runs the app on your computer |
-| `pnpm build` | Builds the app for a Node.js server |
-| `pnpm generate` | Builds a static version |
-| `pnpm preview` | Runs the finished build on your computer |
-| `pnpm lint:fix` | Tidies the code style |
-| `pnpm typecheck` | Looks for type mistakes |
+| Opened the project, or pulled new changes | `pnpm install` |
+| Want to work on the site | `pnpm dev`, then open <http://localhost:3002> |
+| Changed the projects in Webflow | Export the CSV, replace `cms/projects.csv`, then `pnpm sync` |
+| Changed a font, favicon or the share image | Replace the file in `public/` (see [Fonts, favicons and share image](#fonts-favicons-and-share-image)), nothing to run |
+| Am about to push | Follow [Before every push](#before-every-push) |
 
-## Starting a new project from this
+`pnpm dev` and `pnpm generate` run the sync by themselves, so after replacing the CSV you can also just restart `pnpm dev`. Running `pnpm sync` on its own is the quickest way to see whether something failed.
 
-**Update:**
+## Before every push
 
-- `package.json`: the project name
-- `app/composables/useDefault.ts`: site title, description and share image
-- `.env`: `BASE_URL` and `APP_ENV`
-- `app/middleware/`: login rules and the pages they redirect to
-- `app/assets/css/tailwind/`: font and theme
+Do these in order. The whole point is that the files the site needs end up **in GitHub**, so Netlify never has to reach Webflow.
 
-**Delete:**
+1. **If the CMS changed:** in Webflow, export the Projects collection as CSV and replace `cms/projects.csv`.
+2. **Run `pnpm sync`.** It should end with `images: ... 0 failed`. If it lists failed downloads, run it again. If they keep failing, a link in the CSV is wrong or Webflow no longer serves that file.
+3. **Run `pnpm generate`.** It must end with `Build complete`.
+4. **Run `pnpm preview`** and click through Home, Portfolio (page 2 too), one project page and Contact. Check images, fonts and the first service opening on Home.
+5. **Run `git status`.** New or changed files in these places must be committed, not left out:
+   - `cms/projects.csv`
+   - `app/data/projects.ts` (generated, do not edit by hand)
+   - `public/assets/projects/` (project images and videos)
+   - `public/fonts/`, and the images in `public/` (favicons, share image)
+6. `git add .`, then `git commit -m "what changed"`, then `git push`. Netlify rebuilds by itself.
 
-- The demo pages in `app/pages/`
-- `public/demo1.jpg`, `demo2.jpg` and `demo3.jpg`
-- `app/components/modals/`, `app/components/partials/` and the `Sample...` files in `app/components/widgets/`
-- `app/middleware/02.analytics.global.ts` and `app/types/assets.d.ts`
+Optional: `pnpm lint:fix` and `pnpm typecheck` tidy the code and look for mistakes. They are not needed to publish.
 
-**Delete if you don't need them:**
+## How the projects work
 
-- Login: `auth.ts`, `auth-page.ts` and `01.states.global.ts` in `app/middleware/`
-- `usePut`, `useOnline`, and `usePaginate` with `Paginate.vue`
-- `app/plugins/`, which only holds examples
-- `ecosystem.config.cjs`, if you don't host with PM2
+- **Webflow is the source for the project text and images.** Edit them there, export the CSV, run `pnpm sync`.
+- `pnpm sync` does two things: it rewrites `app/data/projects.ts` from the CSV, and it downloads any project image or video that is not in `public/assets/projects/` yet. Files already there are skipped.
+- Every page reads from `app/data/projects.ts`: Home "Featured projects", Portfolio, and `/projects/<slug>`. Changing a project's slug in the CMS changes its address.
+- **Portfolio order and visibility:** the CMS "Sort order" and "show in portfolio" fields. It shows 8 per page (`PORTFOLIO_PER_PAGE` in `app/composables/useProjects.ts`).
+- **Which projects feature on Home:** `app/data/home-featured.ts`. It lists project slugs for the left and right columns.
+- If `pnpm sync` prints "empty in the CMS", those projects have blank fields (location, description, gallery...). Fill them in Webflow and export again.
+- A project page appears only for slugs in the CSV, so a new project needs the CSV exported again.
 
-## Folders
+## Fonts, favicons and share image
+
+Everything is in `public/` and committed to the repo. Nothing loads from Webflow.
+
+| What | Where | Notes |
+| --- | --- | --- |
+| Century Gothic and Helvetica | `public/fonts/` | Declared in `app/assets/css/webflow/webflow.css` (`@font-face`) |
+| Browser tab icons | `public/favicon-light.png`, `public/favicon-dark.png` | 32 x 32. Light is for light browsers, dark for dark ones |
+| iPhone home-screen icon | `public/apple-touch-icon.png` | 180 x 180 |
+| Social share image | `public/og-image.png` | 1200 x 630. Shown when the site is shared on WhatsApp, LinkedIn, etc. |
+
+- **To replace a favicon or the share image:** save the new file over the old one with the same name, then commit. Browsers keep favicons for a long time, so check in a private window.
+- **To change a font:** put the file in `public/fonts/` and change the matching `@font-face` in `webflow.css`.
+- `scripts/sync.mjs` has a `SITE_FILES` list. It only downloads those files from Webflow when they are missing, which was needed once. It is not needed again.
+- **Share links:** the share image needs the full web address. Netlify supplies it. If a different address is needed, set `SITE_URL` in Netlify (Site settings, then Environment variables).
+- Century Gothic and Helvetica are commercial fonts. Keep your licence for web use on file.
+
+## Hosting (Netlify)
+
+`netlify.toml` already holds the settings: it runs `pnpm generate`, publishes `.output/public`, and uses Node 24 with `APP_ENV=production`. Connect the GitHub repo in Netlify and every push to the main branch rebuilds the site.
+
+## Where things are
 
 ```text
 app/
-  pages/         One file per page
+  pages/              One file per page (index, about, services, portfolio, contact, projects/[slug])
   components/
-    modals/      Sample modals
-    partials/    Footer menu, and sample.vue to copy for new components
-    shimmers/    Loading placeholders
-    widgets/     Icon, image, dropdown, page numbers, share, toast
-  composables/   Shared logic: useGet, useAuth, useToast, useModal...
-  middleware/    Runs before a page opens, such as login checks
-  plugins/       Runs when the app starts
-  utils/         Small helpers for dates, numbers, text, arrays and objects
-  types/         TypeScript types
-  assets/css/    Styles
-public/          Files served as they are
-server/          Server code
+    partials/         Navbar and footer
+    widgets/          Reusable pieces: buttons, accordion, project cards, steps
+    modals/           ImageLightbox (the full-view image popup on project pages)
+  data/               projects.ts (generated), home-featured.ts
+  composables/        useProjects.ts (portfolio paging, featured), useModal.ts, useSiteUrl.ts
+  plugins/
+    webflow.client.ts Loads Webflow's animation scripts (temporary, see below)
+    lenis.client.ts   Smooth scrolling. SMOOTHNESS near the top sets the feel (lower is slower)
+  assets/css/         webflow/ (the exported styles), custom/main.css (our own tweaks)
+cms/projects.csv      The Webflow CMS export
+modules/sync-cms.mjs  Runs the sync when dev or generate starts
+scripts/sync.mjs      The sync itself (pnpm sync)
+public/               Files served as they are: assets/, fonts/, js/, icons
 ```
 
-Components, composables, utils and Vue functions are imported for you. So is every lodash function, with a prefix: `lodashMerge`, `lodashIsEmpty`.
+Page text (the About, Services and Home copy) is written directly in the page files in `app/pages/`.
 
-## How to use the main parts
+## Not finished yet
 
-### Get and send data
+Update this list as things get done.
 
-```ts
-const { data, error } = await useGet<Post>('/posts/1')
-await usePost('/posts', { title: 'Hello' })
-await usePut('/posts/1', { title: 'New title' })
-```
-
-They add `BASE_URL` and the login token, and show a toast if the request fails. To show a loading state, use `useFetchState('/posts/1').value.isWorking`.
-
-### Toasts
-
-```ts
-useToast().show('Saved')
-useToastExtended('error').show('Something went wrong')
-```
-
-More examples are in `app/pages/toasts.vue`.
-
-### Modals
-
-```ts
-const modal = useModal('MyModal')
-
-modal.show('MyModal')
-modal.hide()
-modal.hideAll()
-```
-
-Copy `SampleModalA.vue` to make a new one.
-
-### Protect a page
-
-```ts
-definePageMeta({ middleware: ['auth'] })
-```
-
-This controls what visitors see. Your API must still check the login token itself.
-
-## API
-
-| Address | Used by |
-| --- | --- |
-| `POST /auth/login` | Login. Must return `user` and `access_token` |
-| `POST /auth/logout` | Logout |
-| `GET /posts` | Home |
-| `GET /posts/all` | Table and Secret |
-| `GET /posts/:slug` | Single mockup page |
-| `GET /analytics/posts` | Numbers above the table |
-| `POST /posts/status` | Status menu in the table. Placeholder address, change it to yours |
-
-## Settings
-
-| Name | What it does |
-| --- | --- |
-| `BASE_URL` | Address of your API |
-| `APP_ENV` | `local`, `staging` or `production` |
-| `MAIN_NUXT_PORT`, `STAG_NUXT_PORT` | Ports for PM2 |
-
-**Set `APP_ENV` to `production` when you build the live site.** It defaults to `local`, which hides the site from Google. Both values are read when you build, so build again after changing them.
-
-## Versions
-
-| Package | Before | Now |
-| --- | --- | --- |
-| Nuxt | 3.12 | 4.7 |
-| Tailwind CSS | 3 | 4 |
-| daisyUI | 4.9 | 5.8 |
-| ESLint | 8 | 10 |
-| TypeScript | 5.4 | 6.0 |
-| Node.js | 16 or 20 (the files disagreed) | 24 |
-
-TypeScript stays on 6.0 because the ESLint tools don't support version 7 yet.
-
-## What changed from boilerplate-main
-
-**Moved or replaced**
-
-- The app code is in `app/`, which is the Nuxt 4 layout
-- Tailwind and daisyUI settings moved from `tailwind.config.ts` to `app/assets/css/tailwind/`
-- pnpm settings moved from `.npmrc` to `pnpm-workspace.yaml`
-- `nuxt-lodash` is no longer maintained, so `nuxt.config.ts` does its job. The `lodash...` names are the same
-- `env.example` is now `.env.example`, and `ecosystem.config.js` is now `ecosystem.config.cjs`
-
-**Fixed**
-
-- The app crashed when `APP_ENV` was missing
-- `utils/string.ts` had a missing bracket
-- `useGet` and `usePost` now work from buttons and forms in Nuxt 4, where the old way sent some requests twice
-- Images without a Cloudinary transform were downloaded twice
-- The Lato font link asked for weights that Lato doesn't have
-- `useOnline` was called in the wrong place on the table page
-
-**Removed**
-
-- `utils/download.ts`. It came from another project and relied on files that aren't here
-- A duplicate copy of the GitHub workflow
+- **Forms:** the Contact and footer forms do not send anything yet.
+- **Animations:** they still run on Webflow's scripts in `public/js/`, loaded by `webflow.client.ts`, with GSAP loaded first. The plan is to rebuild them with GSAP and delete those files. The Home project cards do not fade in yet.
+- **Clean-up:** template demo pages (`mockups`, `toasts`, `images`, `login` and so on) are still in `app/pages/`. Image `alt` text is missing in places.
 
 ## If something goes wrong
 
 | Problem | Try |
 | --- | --- |
-| `pnpm` is not recognised | Run `npm install -g pnpm`, then open a new terminal |
-| "Unsupported engine" | Run `node -v`. If it's below 24.15, install the latest Node.js 24 |
-| "Failed to fetch" toast | Check `BASE_URL` in `.env`, then restart `pnpm dev` |
-| Odd errors after an update | Delete `node_modules` and `.nuxt`, then run `pnpm install` |
+| Project images or the whole project page missing | Run `pnpm sync`. For a new project, export the CSV again first |
+| Wrong or fallback font | Check the file is in `public/fonts/` and committed |
+| `pnpm` is not recognised | `npm install -g pnpm`, then open a new terminal |
+| "Unsupported engine" | `node -v` must be 24.15 or higher |
+| Red underline on `lenis` or `gsap` in VS Code | `pnpm install`, then in VS Code run "TypeScript: Restart TS Server" |
+| Odd errors after an update | Delete `node_modules` and `.nuxt`, then `pnpm install` |
+| Site looks fine locally but images are missing on Netlify | The images were not committed. Commit `public/assets/projects/` and push |
+
+Built from the `boilerplate-v26` starter.
