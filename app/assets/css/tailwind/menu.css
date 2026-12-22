@@ -1,0 +1,16 @@
+.menu {
+  @apply overflow-hidden p-[unset];
+}
+
+.menu a {
+  @apply rounded-[unset];
+}
+
+/* Add the dropdown-content class next to sub-menu in your HTML when it sits in a dropdown */
+.menu.sub-menu {
+  @apply w-full p-1 shadow-sm bg-gray-100 rounded-box;
+}
+
+.menu.sub-menu > * {
+  @apply mt-1;
+}

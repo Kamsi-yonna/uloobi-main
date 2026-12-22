@@ -1,0 +1,10 @@
+minimumReleaseAgeExcludePrune: true
+trustPolicy: no-downgrade
+
+# pnpm settings (these used to live in .npmrc)
+strictPeerDependencies: false
+shellEmulator: true
+engineStrict: true
+# Packages allowed to run install scripts
+allowBuilds:
+  esbuild: true

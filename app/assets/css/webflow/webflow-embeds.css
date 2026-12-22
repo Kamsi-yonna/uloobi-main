@@ -1,0 +1,51 @@
+.portfolio-item:nth-child(4n + 1),
+            .portfolio-item:nth-child(4n) {
+              grid-column-start: span 8;
+              grid-column-end: span 8;
+            }
+            .portfolio-item:nth-child(4n + 2),
+            .portfolio-item:nth-child(4n + 3) {
+              grid-column-start: span 4;
+              grid-column-end: span 4;
+            }
+            @media screen and (max-width: 991px) {
+              .portfolio-list {
+                grid-auto-rows: 320px;
+              }
+            }
+            @media screen and (max-width: 767px) {
+              .portfolio-list {
+                grid-template-columns: 1fr;
+                grid-auto-rows: 300px;
+              }
+              .portfolio-item:nth-child(n) {
+                grid-column-start: span 1;
+                grid-column-end: span 1;
+              }
+            }
+
+.contact-tab-btn.w--current {
+                    background-color: #4c0013;
+                    color: #fef8ef;
+                  }
+                  .contact-tab-btn {
+                    cursor: pointer;
+                  }
+                  select.contact-input-field {
+                    appearance: none;
+                    -webkit-appearance: none;
+                    border-radius: 0;
+                    background-color: transparent;
+                  }
+                  input[type="file"].contact-input-field {
+                    font-size: 14px;
+                    border-bottom-style: none;
+                    padding-left: 0;
+                  }
+                  .contact-input-field:focus {
+                    outline: none;
+                    border-bottom-color: #4c0013;
+                  }
+                  .contact-submit-btn {
+                    cursor: pointer;
+                  }

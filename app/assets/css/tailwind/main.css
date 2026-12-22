@@ -1,0 +1,41 @@
+/* This file is specifically for the boilerplate.
+  you can remove/modify the codes below to suit the project need */
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+@import 'tailwindcss';
+@import './daisyui.css';
+@import './modal.css';
+@import './table.css';
+@import './menu.css';
+
+@theme {
+  --font-sans: 'Lato', sans-serif;
+}
+
+@layer base {
+  /* Tailwind 4 borders default to the text colour. This keeps the light grey from Tailwind 3 */
+  *,
+  ::before,
+  ::after,
+  ::backdrop {
+    border-color: var(--color-gray-200, currentColor);
+  }
+
+  button:not(:disabled),
+  [role='button'] {
+    cursor: pointer;
+  }
+}
+
+body {
+  @apply bg-gray-200;
+}
+
+/* Consistent spacing on the sides of code snippet */
+.mockup-code pre::before {
+  margin-right: 0;
+}
+
+.mockup-code pre {
+  padding: 0 2ch;
+}

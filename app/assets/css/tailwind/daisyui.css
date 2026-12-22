@@ -1,0 +1,16 @@
+/* DaisyUI setup and theme overrides (these used to live in tailwind.config.ts) */
+
+@plugin 'daisyui' {
+  themes: fantasy --default;
+  logs: false;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'fantasy';
+  default: true;
+
+  --radius-box: 0.5rem; /* border-radius for cards and other big elements */
+  --radius-field: 0.25rem; /* border-radius for buttons, inputs and similar elements */
+  --radius-selector: 0.375rem; /* border-radius for badges and other small elements */
+  --border: 1px;
+}

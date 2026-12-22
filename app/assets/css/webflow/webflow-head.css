@@ -1,0 +1,112 @@
+.wf-force-outline-none[tabindex="-1"]:focus {
+        outline: none;
+      }
+
+html.w-mod-js:not(.w-mod-ix3)
+        :is(
+          .home-hero-big-text,
+          .home-sub-heading,
+          .display-1.second,
+          .sub-heading-2,
+          [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]:is(
+            :is(
+                [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]:is(
+                  :is(
+                    *:has(> .footer-contact-link-block),
+                    *:has(> .footer-contact-link-block)
+                  )
+                ),
+                [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]
+                  :is(
+                    :is(
+                      *:has(> .footer-contact-link-block),
+                      *:has(> .footer-contact-link-block)
+                    )
+                  )
+              )
+              .footer-contact-arrow
+          ),
+          [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]
+            :is(
+              :is(
+                  [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]:is(
+                    :is(
+                      *:has(> .footer-contact-link-block),
+                      *:has(> .footer-contact-link-block)
+                    )
+                  ),
+                  [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]
+                    :is(
+                      :is(
+                        *:has(> .footer-contact-link-block),
+                        *:has(> .footer-contact-link-block)
+                      )
+                    )
+                )
+                .footer-contact-arrow
+            ),
+          [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]:is(
+            :is(
+                [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]:is(
+                  :is(*:has(> .btn-primary-beige), *:has(> .btn-primary-beige))
+                ),
+                [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]
+                  :is(
+                    :is(
+                      *:has(> .btn-primary-beige),
+                      *:has(> .btn-primary-beige)
+                    )
+                  )
+              )
+              .btn-beige-text
+          ),
+          [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]
+            :is(
+              :is(
+                  [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]:is(
+                    :is(
+                      *:has(> .btn-primary-beige),
+                      *:has(> .btn-primary-beige)
+                    )
+                  ),
+                  [data-wf-component-id="849ef67c-11f6-ccfc-203d-c46477179e0b"]
+                    :is(
+                      :is(
+                        *:has(> .btn-primary-beige),
+                        *:has(> .btn-primary-beige)
+                      )
+                    )
+                )
+                .btn-beige-text
+            ),
+          .navbar,
+          :is(*:has(> .btn-primary), *:has(> .btn-primary)) .btn-text,
+          .sticky-scroll-content,
+          .sticky-gap-block,
+          .home-sub-heading-wrap.home-about,
+          .services-row-block,
+          .services-step-list .services-row-block
+        ) {
+        visibility: hidden !important;
+      }
+      @media not all and (prefers-reduced-motion: reduce) {
+        html.w-mod-js:not(.w-mod-ix3)
+          :is(
+            .portfolio-item,
+            .eyebrow-text.eyebrow-light.heading-section.heading-section-light.text-body.text-body-light.text-body-large.services-title-text.services-detail-text.step-title-text.step-body-text,
+            .img-frame-block.home-project-img-wrap.home-work-img-block,
+            .about-service-grid .about-service-item,
+            .services-steps-list .step-item,
+            .about-step-list .step-item,
+            .services-faq-list .acc-item,
+            .practice-item-block.project-meta-item.home-showcase-item.home-project-item,
+            .shared-card-block,
+            .services-row-block.services-title-wrap.services-content-block.services-detail-text,
+            :is(*:has(> .acc-question-block), *:has(> .acc-question-block))
+              .acc-question-text,
+            .navbar,
+            .navbar-logo-img
+          ) {
+          visibility: hidden !important;
+        }
+      }

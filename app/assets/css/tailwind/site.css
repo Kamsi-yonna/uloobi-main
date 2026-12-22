@@ -1,0 +1,5 @@
+/* Tailwind for small tweaks only. Utilities and theme, no reset and no daisyUI,
+   so it cannot change how the Webflow CSS looks. */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
