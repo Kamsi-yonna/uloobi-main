@@ -54,6 +54,7 @@ onBeforeUnmount(() => {
       class="lightbox"
       role="dialog"
       aria-modal="true"
+      data-lenis-prevent
       :aria-label="alt ? `${alt}, full view` : 'Image full view'"
       :style="{ zIndex: modal.zIndex }"
       @click.self="modal.hide()"

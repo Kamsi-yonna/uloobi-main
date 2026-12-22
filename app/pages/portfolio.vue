@@ -31,6 +31,7 @@ const route = useRoute()
 const router = useRouter()
 const { pages, forPage } = usePortfolioPages()
 const grid = ref<HTMLElement | null>(null)
+const { $lenis } = useNuxtApp()
 
 // Page 1 is what gets generated, so ?page=N is read after mount (keeps hydration clean)
 const page = ref(1)
@@ -41,10 +42,17 @@ const pageHref = (n: number) => (n > 1 ? `/portfolio?page=${n}` : '/portfolio')
 onMounted(() => { page.value = clampPage(Number(route.query.page)) })
 watch(() => route.query.page, (q) => { page.value = clampPage(Number(q)) }) // browser back / forward
 
-function go(n: number) {
+async function go(n: number) {
   if (n < 1 || n > pages) return
-  router.push({ query: n > 1 ? { page: n } : {} })
-  grid.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  await router.push({ query: n > 1 ? { page: n } : {} })
+  await nextTick()
+  // Nuxt scrolls to the top after a page change; scroll to the grid once that has happened.
+  // Lenis owns scrolling, so ask it (plain smooth scrolling is the fallback).
+  setTimeout(() => {
+    const lenis = $lenis.value
+    if (lenis && grid.value) lenis.scrollTo(grid.value, { offset: -80 })
+    else grid.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }, 120)
 }
 const metaDef = useDefault('meta')
 

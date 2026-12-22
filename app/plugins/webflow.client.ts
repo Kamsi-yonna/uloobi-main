@@ -4,14 +4,16 @@
 //
 // `$webflowReady` resolves once Webflow and its interactions have started, so a component
 // can wait for it before talking to the Webflow runtime (see AccordionItem `defaultOpen`).
+// GSAP and its plugins must load BEFORE the Webflow runtime: Webflow's interactions look for
+// ScrollTrigger when they start, and without it the scroll fade-ins never run.
 const scripts = [
   '/js/jquery-3.5.1.min.js',
-  '/js/webflow.schunk.36b8fb49256177c8.js',
-  '/js/webflow.schunk.2a594af7239a478e.js',
-  '/js/webflow.951ce1bf.ce15a85dac72e4b7.js',
   '/js/gsap.min.js',
   '/js/SplitText.min.js',
-  '/js/ScrollTrigger.min.js'
+  '/js/ScrollTrigger.min.js',
+  '/js/webflow.schunk.36b8fb49256177c8.js',
+  '/js/webflow.schunk.2a594af7239a478e.js',
+  '/js/webflow.951ce1bf.ce15a85dac72e4b7.js'
 ]
 
 const loadScript = (src: string) => new Promise<void>((resolve, reject) => {
