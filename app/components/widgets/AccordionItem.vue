@@ -9,18 +9,31 @@
 //
 // `home` is the Home page "Our services" look (h5, plus icon, large light answer text).
 // `top` adds the extra home-top-block class the first Home item carries.
-withDefaults(defineProps<{
+// `defaultOpen` opens the item when the page loads (the others stay closed and behave as usual).
+const props = withDefaults(defineProps<{
   n: number
   question: string
   answer?: string
   home?: boolean
   top?: boolean
+  defaultOpen?: boolean
 }>(), { answer: '' })
+
+const toggle = ref<HTMLElement | null>(null)
+
+// The Webflow runtime owns the open/close state, so open it the way a visitor would:
+// wait until Webflow has started, then send the same event its toggle listens for.
+onMounted(async () => {
+  if (!props.defaultOpen) return
+  await useNuxtApp().$webflowReady
+  toggle.value?.dispatchEvent(new MouseEvent('ontouchstart' in window ? 'click' : 'mouseup', { bubbles: true, cancelable: true, view: window }))
+})
 </script>
 
 <template>
   <div class="acc-item w-dropdown" data-delay="0" data-hover="false">
     <div
+      ref="toggle"
       :aria-controls="`w-dropdown-list-${n}`"
       aria-expanded="false"
       aria-haspopup="menu"

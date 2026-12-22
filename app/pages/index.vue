@@ -100,7 +100,7 @@ detail into somewhere you'll love to return to." class="home-sub-heading-wrap ho
 <div class="home-title-outer-wrap"></div>
 </div>
 <div class="home-what-outer-wrap" data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbc4">
-<AccordionItem data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbc5" :n="0" home top
+<AccordionItem data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbc5" :n="0" home top default-open
   question="01 — Interior Design"
   answer="We transform residential and commercial interiors through cohesive spatial planning, material curation, and custom furniture selection. From early moodboards to final styling, every finish, fixture, and lighting detail is balanced for comfort and daily function." />
 <AccordionItem data-w-id="34d84552-c58a-1a06-cdff-8205b5a5cbcf" :n="1" home
@@ -140,7 +140,7 @@ Experience your space before construction begins through
 </div>
 <div class="btn-wrap">
 <div class="btn-cta-wrap tablet">
-<AppButton to="/contact" text="get a quote" />
+<AppButton to="/contact" text="let's begin" />
 </div>
 </div>
 </div>
