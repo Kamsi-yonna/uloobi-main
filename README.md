@@ -68,13 +68,13 @@ Everything is in `public/` and committed to the repo. Nothing loads from Webflow
 app/
   pages/              One file per page (index, about, services, portfolio, contact, projects/[slug])
   components/
-    partials/         Navbar and footer
+    partials/         Navbar, footer, PageLoader (the first-visit logo intro, used in app.vue)
     widgets/          Reusable pieces: buttons, accordion, project cards, steps
     modals/           ImageLightbox (the full-view image popup on project pages)
   data/               projects.ts (generated), home-featured.ts
   composables/        useProjects.ts (portfolio paging, featured), useModal.ts, useSiteUrl.ts
   plugins/
-    webflow.client.ts Loads Webflow's animation scripts (temporary, see below)
+    webflow.client.ts Loads Webflow's animation scripts (they stay, see below)
     lenis.client.ts   Smooth scrolling. SMOOTHNESS near the top sets the feel (lower is slower)
   assets/css/         webflow/ (the exported styles), custom/main.css (our own tweaks)
 cms/projects.csv      The Webflow CMS export
@@ -85,12 +85,16 @@ public/               Files served as they are: assets/, fonts/, js/, icons
 
 Page text (the About, Services and Home copy) is written directly in the page files in `app/pages/`.
 
+## The intro screen
+
+`app/components/partials/PageLoader.vue` is the logo intro (Ụ Ó, then Ụlọ Óbì, then the screen lifts). It plays once per browser session and is skipped for people who have reduce motion switched on. To see it again while testing, open a private window. To turn it off, delete `<PageLoader />` from `app/app.vue`. The animation is plain CSS at the bottom of that file; the timings are in seconds there.
+
 ## Not finished yet
 
 Update this list as things get done.
 
 - **Forms:** the Contact and footer forms do not send anything yet.
-- **Animations:** they still run on Webflow's scripts in `public/js/`, loaded by `webflow.client.ts`, with GSAP loaded first. The plan is to rebuild them with GSAP and delete those files. The Home project cards do not fade in yet.
+- **Animations:** the existing ones stay on Webflow's scripts in `public/js/`, loaded by `webflow.client.ts` with GSAP loaded first. Leave them as they are. New animations are written in Nuxt with GSAP. The Home project cards do not fade in yet.
 - **Clean-up:** template demo pages (`mockups`, `toasts`, `images`, `login` and so on) are still in `app/pages/`. Image `alt` text is missing in places.
 
 ## If something goes wrong
