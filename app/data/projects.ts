@@ -79,7 +79,10 @@ export const projects: Project[] = [
     ],
     image: "/assets/projects/oakmont-apartments/final-second-1.jpg",
     thumbnail: "/assets/projects/oakmont-apartments/final-first-1.jpg",
-    gallery: []
+    gallery: [
+      "/assets/projects/oakmont-apartments/final-second-1.jpg",
+      "/assets/projects/oakmont-apartments/final-first-1.jpg"
+    ]
   },
   {
     slug: "project-lewa-iwe-kitchen",

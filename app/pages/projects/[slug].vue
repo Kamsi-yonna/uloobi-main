@@ -22,6 +22,15 @@ useSeoMeta({
   ogImage: heroImage,
 })
 
+// Full-view popup (components/modals/ImageLightbox.vue): the hero plus the gallery, no duplicates
+const lightboxImages = [...new Set([heroImage, ...project.gallery])]
+const lightboxIndex = ref(0)
+const lightbox = useModal('ImageLightbox')
+function openLightbox(src: string) {
+  lightboxIndex.value = Math.max(0, lightboxImages.indexOf(src))
+  lightbox.show('ImageLightbox')
+}
+
 const meta = [
   { label: 'Location', value: project.location },
   { label: 'Type', value: project.type },
@@ -36,9 +45,9 @@ const meta = [
         <p class="eyebrow-text">Project</p>
         <p class="eyebrow-text">Portfolio</p>
       </div>
-      <div class="img-frame-block img-frame-wide">
+      <button type="button" class="img-frame-block img-frame-wide project-zoom" :aria-label="`View ${project!.name} full size`" @click="openLightbox(heroImage)">
         <img class="img-fill-block" :alt="project!.name" :src="heroImage" />
-      </div>
+      </button>
     </div>
   </section>
 
@@ -70,9 +79,9 @@ const meta = [
       <p class="eyebrow-text">Gallery</p>
       <div class="portfolio-list">
         <div v-for="(img, i) in project!.gallery" :key="img" class="portfolio-item">
-          <div class="portfolio-card-block">
+          <button type="button" class="portfolio-card-block project-zoom" :aria-label="`View image ${i + 1} full size`" @click="openLightbox(img)">
             <img class="portfolio-card-img" :alt="`${project!.name}, image ${i + 1}`" loading="lazy" :src="img" />
-          </div>
+          </button>
         </div>
         <div v-if="project!.video" class="portfolio-item">
           <div class="portfolio-card-block">
@@ -82,4 +91,6 @@ const meta = [
       </div>
     </div>
   </section>
+
+  <ImageLightbox v-model:index="lightboxIndex" :images="lightboxImages" :alt="project!.name" />
 </template>

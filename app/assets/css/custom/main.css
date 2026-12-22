@@ -1,1 +1,14 @@
 /* Our own styles go here. They load after the Webflow CSS, so they win. */
+
+/* Project images that open the full-view popup are buttons: strip the button look,
+   keep the Webflow frame/card look. */
+.project-zoom {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  cursor: zoom-in;
+}
