@@ -2,7 +2,8 @@
 //
 //   1. Reads the CMS export  cms/projects.csv   (Webflow > CMS > Projects > Export)
 //   2. Rewrites              app/data/projects.ts
-//   3. Downloads any project image / video not already in public/assets/projects/
+//   3. Downloads any project image / video not already in public/assets/projects/,
+//      plus the fonts, favicons and share image listed in SITE_FILES (into public/)
 //
 // It also runs by itself every time you start `pnpm dev` or run `pnpm generate`
 // (see modules/sync-cms.mjs), so after exporting a new CSV you only restart dev.
@@ -130,6 +131,26 @@ function readProjects(csvPath) {
   return { projects, downloads }
 }
 
+// Site files that used to load from Webflow's servers (fonts, favicons, social-share image).
+// Downloaded once into public/ and then kept in the repo, so the site no longer needs Webflow.
+const SITE_FILES = {
+  'fonts/helvetica-oblique.ttf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a88f79803cd6ea5ed1_Helvetica-Oblique.ttf',
+  'fonts/helvetica.ttf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a85893187c22d1f3e6_Helvetica.ttf',
+  'fonts/helvetica-bold.ttf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8506b66ecf4ddadc4_Helvetica-Bold.ttf',
+  'fonts/helvetica-light-587ebe5a59211.ttf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8d205c284b997fc65_helvetica-light-587ebe5a59211.ttf',
+  'fonts/helvetica-boldoblique.ttf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a852d6975d9d621226_Helvetica-BoldOblique.ttf',
+  'fonts/century-gothic-regular.ttf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b16e95d3d9355c79d7496a8_Century%20Gothic%20Regular.ttf',
+  'fonts/century-gothic-italic.otf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a85893187c22d1f3d4_Century%20Gothic%20Italic.otf',
+  'fonts/century-gothic.otf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8eea00f613787e984_Century%20Gothic.otf',
+  'fonts/century-gothic-bold.otf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a88f79803cd6ea5ebf_Century%20Gothic%20Bold.otf',
+  'fonts/century-gothic-bold-italic.otf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8263e791d40677ee3_Century%20Gothic%20Bold%20Italic.otf',
+  'fonts/helvetica-compressed-5871d14b6903a.otf': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8b25e959c45d07698_helvetica-compressed-5871d14b6903a.otf',
+  'favicon-light.png': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8feba5af09a95a380d179_favicon-light.png',
+  'favicon-dark.png': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8feb2b23cb24b7d321e2c_favicon-dark.png',
+  'apple-touch-icon.png': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8fec340f7dee6806dadd5_webclip.png',
+  'og-image.png': 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8ff3ed7572e483ec47d6c_OG-light.png',
+}
+
 // ---------- step 3: download what is missing ----------
 async function download({ url, dest }, root) {
   const file = resolve(root, dest)
@@ -146,6 +167,7 @@ export async function sync({ root = process.cwd(), csv, images = true, log = con
   if (!existsSync(csvPath)) throw new Error(`CMS export not found: ${csvPath}`)
 
   const { projects, downloads } = readProjects(csvPath)
+  for (const [file, url] of Object.entries(SITE_FILES)) downloads.push({ url, dest: `public/${file}` })
   const out = resolve(root, 'app/data/projects.ts')
   const ts = HEADER + JSON.stringify(projects, null, 2).replace(/"([a-zA-Z]+)":/g, '$1:') + FOOTER
   const changed = !existsSync(out) || readFileSync(out, 'utf8') !== ts

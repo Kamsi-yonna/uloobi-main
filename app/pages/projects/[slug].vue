@@ -19,7 +19,7 @@ useSeoMeta({
   description,
   ogTitle: `${project.name} | Ulo Obi Studio`,
   ogDescription: description,
-  ogImage: heroImage,
+  ogImage: useAbsoluteUrl(heroImage),
 })
 
 // Full-view popup (components/modals/ImageLightbox.vue): the hero plus the gallery, no duplicates

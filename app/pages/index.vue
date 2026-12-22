@@ -229,24 +229,6 @@ Experience your space before construction begins through
 </div>
 </div>
 </section>
-<section class="section home-showreel-section util-hide">
-<div class="home-showreel-main-wrap" data-w-id="4e1e425c-3bff-7ac0-1463-e19d9730e39d">
-<div class="home-showreel-sticky-wrap">
-<div class="home-showreel-block">
-<div class="home-showreel-img-wrap">
-<div class="home-work-inner-block cc-hide w-background-video w-background-video-atom" data-autoplay="true" data-loop="true" data-poster-url="https://cdn.prod.website-files.com/6974dee45e233407f3ea0e9a%2F69771172c25f5c43d955f445_0_Fashion_Style_1280x720_poster.0000000.jpg" data-video-urls="https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b1e4464abdff4fc0724e2d2_0_Fashion_Style_1280x720_mp4.mp4,https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b1e4464abdff4fc0724e2d2_0_Fashion_Style_1280x720_poster.0000000.jpg,https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b1e4464abdff4fc0724e2d2_0_Fashion_Style_1280x720_webm.webm" data-wf-ignore="true">
-<video autoplay="" data-object-fit="cover" data-wf-ignore="true" id="4e1e425c-3bff-7ac0-1463-e19d9730e3a3-video" loop="" muted="" playsinline="" style='background-image: url("https://cdn.prod.website-files.com/6974dee45e233407f3ea0e9a%2F69771172c25f5c43d955f445_0_Fashion_Style_1280x720_poster.0000000.jpg");'>
-<source data-wf-ignore="true" src="https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b1e4464abdff4fc0724e2d2_0_Fashion_Style_1280x720_mp4.mp4"/>
-<source data-wf-ignore="true" src="https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b1e4464abdff4fc0724e2d2_0_Fashion_Style_1280x720_poster.0000000.jpg"/>
-<source data-wf-ignore="true" src="https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b1e4464abdff4fc0724e2d2_0_Fashion_Style_1280x720_webm.webm"/>
-</video>
-</div>
-<img alt="" class="home-work-inner-block" loading="lazy" src="/assets/images/project-lewa-kitchen-2.png"/>
-</div>
-</div>
-</div>
-</div>
-</section>
 </template>
 
 <script setup lang="ts">

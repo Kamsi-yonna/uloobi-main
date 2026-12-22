@@ -2053,7 +2053,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Helvetica;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a88f79803cd6ea5ed1_Helvetica-Oblique.ttf") format("truetype");
+  src: url("/fonts/helvetica-oblique.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -2061,7 +2061,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Helvetica;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a85893187c22d1f3e6_Helvetica.ttf") format("truetype");
+  src: url("/fonts/helvetica.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -2069,7 +2069,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Helvetica;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8506b66ecf4ddadc4_Helvetica-Bold.ttf") format("truetype");
+  src: url("/fonts/helvetica-bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -2077,7 +2077,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: "Helvetica 587 Ebe 5 A 59211";
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8d205c284b997fc65_helvetica-light-587ebe5a59211.ttf") format("truetype");
+  src: url("/fonts/helvetica-light-587ebe5a59211.ttf") format("truetype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -2085,7 +2085,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Helvetica;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a852d6975d9d621226_Helvetica-BoldOblique.ttf") format("truetype");
+  src: url("/fonts/helvetica-boldoblique.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -2093,7 +2093,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Century Gothic;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b16e95d3d9355c79d7496a8_Century%20Gothic%20Regular.ttf") format("truetype");
+  src: url("/fonts/century-gothic-regular.ttf") format("truetype");
   font-weight: 200;
   font-style: normal;
   font-display: swap;
@@ -2101,7 +2101,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Century Gothic;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b16e95d3d9355c79d7496a8_Century%20Gothic%20Regular.ttf") format("truetype");
+  src: url("/fonts/century-gothic-regular.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -2109,7 +2109,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Century Gothic;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b16e95d3d9355c79d7496a8_Century%20Gothic%20Regular.ttf") format("truetype");
+  src: url("/fonts/century-gothic-regular.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -2117,7 +2117,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Century Gothic;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a85893187c22d1f3d4_Century%20Gothic%20Italic.otf") format("opentype");
+  src: url("/fonts/century-gothic-italic.otf") format("opentype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -2125,7 +2125,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Century Gothic;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8eea00f613787e984_Century%20Gothic.otf") format("opentype");
+  src: url("/fonts/century-gothic.otf") format("opentype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -2133,7 +2133,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Century Gothic;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a88f79803cd6ea5ebf_Century%20Gothic%20Bold.otf") format("opentype");
+  src: url("/fonts/century-gothic-bold.otf") format("opentype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -2141,7 +2141,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Century Gothic;
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8263e791d40677ee3_Century%20Gothic%20Bold%20Italic.otf") format("opentype");
+  src: url("/fonts/century-gothic-bold-italic.otf") format("opentype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -2149,7 +2149,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: "Helvetica Compressed 5871 D 14 B 6903 A";
-  src: url("https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af345a8b25e959c45d07698_helvetica-compressed-5871d14b6903a.otf") format("opentype");
+  src: url("/fonts/helvetica-compressed-5871d14b6903a.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;

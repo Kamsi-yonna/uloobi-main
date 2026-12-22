@@ -32,9 +32,9 @@ export default defineNuxtConfig({
       bodyAttrs: { class: 'body' },
       meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
       link: [
-        { rel: 'icon', type: 'image/png', sizes: '32x32', media: '(prefers-color-scheme: light)', href: 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8feba5af09a95a380d179_favicon-light.png' },
-        { rel: 'icon', type: 'image/png', sizes: '32x32', media: '(prefers-color-scheme: dark)', href: 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8feb2b23cb24b7d321e2c_favicon-dark.png' },
-        { rel: 'apple-touch-icon', sizes: '180x180', href: 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8fec340f7dee6806dadd5_webclip.png' }
+        { rel: 'icon', type: 'image/png', sizes: '32x32', media: '(prefers-color-scheme: light)', href: '/favicon-light.png' },
+        { rel: 'icon', type: 'image/png', sizes: '32x32', media: '(prefers-color-scheme: dark)', href: '/favicon-dark.png' },
+        { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }
       ]
     }
   },
@@ -48,7 +48,10 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       appENV: process.env.APP_ENV || 'local',
-      baseURL: process.env.BASE_URL || ''
+      baseURL: process.env.BASE_URL || '',
+      // Full address of the live site: social-share images need an absolute link.
+      // Netlify sets URL by itself; set SITE_URL to override.
+      siteUrl: process.env.SITE_URL || process.env.URL || 'https://uloobi.com'
     }
   },
 
