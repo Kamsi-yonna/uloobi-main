@@ -61,14 +61,22 @@ export const projects: Project[] = [
     slug: "oakmont-apartments",
     name: "Oakmont Apartments",
     index: 2,
-    type: null,
-    location: null,
-    date: null,
-    year: null,
+    type: "Residential",
+    location: "Lagos, Nigeria",
+    date: "2026-01-01",
+    year: 2026,
     sortOrder: null,
     showInPortfolio: true,
-    description: [],
-    keyElements: [],
+    description: [
+      "Oakmont's front is a terracotta lattice that wraps the building like a woven screen. Each open cell lets in air and daylight while keeping the homes behind it private, and the plants growing through the grid make the façade look softer as it ages.",
+      "Underneath, the ground floor pulls back into shade, with a covered parking bay and metal gates. At the top, a white volume with glazing and planted terraces gives the residents a garden above Lagos."
+    ],
+    keyElements: [
+      "A terracotta lattice that filters sun and protects privacy",
+      "Planting woven through the façade and along the roof",
+      "A recessed, shaded ground floor with covered parking",
+      "A rooftop terrace with greenery"
+    ],
     image: "/assets/projects/oakmont-apartments/final-second-1.jpg",
     thumbnail: "/assets/projects/oakmont-apartments/final-first-1.jpg",
     gallery: []
@@ -228,8 +236,16 @@ export const projects: Project[] = [
     year: 2020,
     sortOrder: 7,
     showInPortfolio: true,
-    description: [],
-    keyElements: [],
+    description: [
+      "Rona is a house that seems to hover. Set among trees with the hills rising behind it, the upper floor slides out over a glass-walled ground level, so the whole house feels lifted off the garden rather than planted in it.",
+      "You approach across wide white stepping stones, with grass running between them and pale spheres of light glowing along the path. Inside, glass on both levels dissolves the line between rooms and landscape, and a warm, banded timber core keeps the white volumes from feeling cold."
+    ],
+    keyElements: [
+      "A floating upper floor that shelters the terrace below",
+      "Full-height glazing that brings the hills and planting indoors",
+      "A warm timber core against clean white planes",
+      "A stepped, softly lit approach that makes arriving part of the experience"
+    ],
     image: "/assets/projects/project-rona/villa1.jpg",
     thumbnail: "/assets/projects/project-rona/villa5.jpg",
     gallery: [
@@ -251,8 +267,16 @@ export const projects: Project[] = [
     year: 2024,
     sortOrder: 8,
     showInPortfolio: true,
-    description: [],
-    keyElements: [],
+    description: [
+      "Tropicana is a house that plays with light. Rather than one solid block, it is built from boxes pushed and pulled against each other, some in white, some wrapped in charcoal louvres, and one lined with warm timber slats where it faces the sky.",
+      "At the front, a wide canopy reaches out over the entrance and the car port, giving the street a generous welcome. A slate-clad wall and timber gate hold the edge of the plot, and the louvres let the family decide how open or private each room feels."
+    ],
+    keyElements: [
+      "Interlocking volumes that give the façade shadow and rhythm",
+      "Adjustable louvres for shade, privacy and filtered light",
+      "A bold entrance canopy lined with timber",
+      "A textured stone wall and warm timber gate at the boundary"
+    ],
     image: "/assets/projects/project-tropicana/project-tropicana-3.jpg",
     thumbnail: "/assets/projects/project-tropicana/project-tropicana-1.jpg",
     gallery: [
@@ -302,13 +326,21 @@ export const projects: Project[] = [
     name: "Project M4",
     index: 12,
     type: "Residential",
-    location: null,
-    date: null,
-    year: null,
+    location: "Texas, U.S.A",
+    date: "2025-01-01",
+    year: 2025,
     sortOrder: 13,
     showInPortfolio: true,
-    description: [],
-    keyElements: [],
+    description: [
+      "M4 sketches out a home for Texas light. A thin roof plane floats over the house like a lid and throws long shadows, so the glass below stays cool even in the heat.",
+      "A wall of pale stone gives the house its weight, while timber screens, a timber gate and warm entrance doors soften it. The drawing shows people in the rooms and the garden, because the house was imagined as somewhere to live in, not just to look at."
+    ],
+    keyElements: [
+      "A floating roof with deep overhangs for shade",
+      "Pale stone and warm timber used together",
+      "Large glazed openings that connect the living spaces to the garden",
+      "A planted frontage that softens the boundary"
+    ],
     image: "/assets/projects/project-m4/project-m4.jpg",
     thumbnail: "/assets/projects/project-m4/project-m4.jpg",
     gallery: [
@@ -325,8 +357,17 @@ export const projects: Project[] = [
     year: 2024,
     sortOrder: 9,
     showInPortfolio: true,
-    description: [],
-    keyElements: [],
+    description: [
+      "This bedroom starts with one decision: a deep navy bed. Everything else was chosen to keep it company, soft grey panelled walls, a touch of pale blue, walnut bedside tables on slim metal legs and a rug whose geometry echoes the colours of the room.",
+      "The lighting does the rest. A pendant hangs low over each side of the bed, a tall floor lamp stands guard in the corner, and three round botanical artworks sit above the headboard so the wall has something quiet to say."
+    ],
+    keyElements: [
+      "A navy upholstered bed as the anchor of the room",
+      "Textured grey panelling with a single soft-blue accent wall",
+      "Walnut furniture with slim metal legs",
+      "Layered pendant and floor lighting for evening calm",
+      "A wardrobe and media wall with a timber detail"
+    ],
     image: "/assets/projects/project-kuch/3.jpg",
     thumbnail: "/assets/projects/project-kuch/1.jpg",
     gallery: [
