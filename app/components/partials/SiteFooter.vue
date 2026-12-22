@@ -55,7 +55,7 @@
 </div>
 <div class="footer-contact">
 <div>Connect</div>
-<NavLink variant="footer" data-w-id="acafbe09-be6f-8211-97d2-52e5446cff91" to="mailto:hello@uloobi.com" text="Email" /><NavLink variant="footer" data-w-id="8b7cd909-cee1-1515-9a0e-af7f63714e5c" to="https://www.instagram.com/uloobistudio/" rel="noopener" target="_blank" text="Instagram" /><NavLink variant="footer" data-w-id="acafbe09-be6f-8211-97d2-52e5446cff96" to="#" text="WhatsApp" />
+<NavLink variant="footer" data-w-id="acafbe09-be6f-8211-97d2-52e5446cff91" to="mailto:hello@uloobi.com" text="Email" /><NavLink variant="footer" data-w-id="8b7cd909-cee1-1515-9a0e-af7f63714e5c" to="https://www.instagram.com/uloobistudio/" rel="noopener" target="_blank" text="Instagram" /><NavLink variant="footer" data-w-id="acafbe09-be6f-8211-97d2-52e5446cff96" to="https://wa.me/2348174620904" rel="noopener" target="_blank" text="WhatsApp" />
 </div>
 </div>
 </div>
