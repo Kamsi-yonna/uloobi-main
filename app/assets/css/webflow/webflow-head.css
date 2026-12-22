@@ -79,7 +79,6 @@ html.w-mod-js:not(.w-mod-ix3)
                 )
                 .btn-beige-text
             ),
-          .navbar,
           :is(*:has(> .btn-primary), *:has(> .btn-primary)) .btn-text,
           .sticky-scroll-content,
           .sticky-gap-block,
@@ -103,9 +102,7 @@ html.w-mod-js:not(.w-mod-ix3)
             .shared-card-block,
             .services-row-block.services-title-wrap.services-content-block.services-detail-text,
             :is(*:has(> .acc-question-block), *:has(> .acc-question-block))
-              .acc-question-text,
-            .navbar,
-            .navbar-logo-img
+              .acc-question-text
           ) {
           visibility: hidden !important;
         }

@@ -1,9 +1,9 @@
 <template>
-<div class="navbar w-nav" data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c05" role="banner">
+<div class="navbar w-nav" data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner">
 <div class="navbar-container w-container">
 <div class="navbar-content-block">
 <div class="navbar-logo-block">
-<a class="navbar-logo w-nav-brand" href="/"><img alt="" class="navbar-logo-img" loading="lazy" src="/assets/images/uo-crimson-secondary-logo.svg"/></a>
+<a class="navbar-logo w-nav-brand" href="/"><img alt="" class="navbar-logo-img" loading="eager" src="/assets/images/uo-crimson-secondary-logo.svg"/></a>
 </div>
 <nav class="nav-menu w-nav-menu" role="navigation">
 <div class="nav-menu-wrapper">
