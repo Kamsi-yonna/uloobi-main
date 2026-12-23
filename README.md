@@ -43,7 +43,7 @@ Optional: `pnpm lint:fix` and `pnpm typecheck` tidy the code and look for mistak
 
 ## Fonts, favicons and share image
 
-Everything is in `public/` and committed to the repo. Nothing loads from Webflow.
+**Right now the fonts, favicons, share image and a Home video still load from Webflow, so keep the Webflow site published.** The version with these files in `public/` is in the `backup-all-work` branch. Once they are brought back, the notes below apply.
 
 | What | Where | Notes |
 | --- | --- | --- |
@@ -57,6 +57,16 @@ Everything is in `public/` and committed to the repo. Nothing loads from Webflow
 - `scripts/sync.mjs` has a `SITE_FILES` list. It only downloads those files from Webflow when they are missing, which was needed once. It is not needed again.
 - **Share links:** the share image needs the full web address. Netlify supplies it. If a different address is needed, set `SITE_URL` in Netlify (Site settings, then Environment variables).
 - Century Gothic and Helvetica are commercial fonts. Keep your licence for web use on file.
+
+## Forms
+
+The two Contact page forms (Quick message, Full project brief) go to Netlify Forms, which stores them and emails a notification.
+
+- The fields are in `app/pages/contact.vue`. Sending is handled by `app/components/widgets/NetlifyForm.vue`.
+- **If you add, rename or remove a field, make the same change in `public/__forms.html`.** Netlify reads that file to learn the fields, and drops answers it doesn't know about.
+- Once, in Netlify: Forms, "Enable form detection", then deploy again. Add an email notification for form submissions.
+- Forms are only stored and emailed on the live site, not from localhost.
+- The toast texts are at the top of `NetlifyForm.vue`.
 
 ## Hosting (Netlify)
 
@@ -72,7 +82,7 @@ app/
     widgets/          Reusable pieces: buttons, accordion, project cards, steps
     modals/           ImageLightbox (the full-view image popup on project pages)
   data/               projects.ts (generated), home-featured.ts
-  composables/        useProjects.ts (portfolio paging, featured), useModal.ts, useSiteUrl.ts
+  composables/        useProjects.ts (portfolio paging, featured), useModal.ts
   plugins/
     webflow.client.ts Loads Webflow's animation scripts (they stay, see below)
     lenis.client.ts   Smooth scrolling. SMOOTHNESS near the top sets the feel (lower is slower)
@@ -93,9 +103,9 @@ Page text (the About, Services and Home copy) is written directly in the page fi
 
 Update this list as things get done.
 
-- **Forms:** the Contact and footer forms do not send anything yet.
+- **Footer form:** hidden and not connected to anything.
 - **Animations:** the existing ones stay on Webflow's scripts in `public/js/`, loaded by `webflow.client.ts` with GSAP loaded first. Leave them as they are. New animations are written in Nuxt with GSAP. The Home project cards do not fade in yet.
-- **Clean-up:** template demo pages (`mockups`, `toasts`, `images`, `login` and so on) are still in `app/pages/`. Image `alt` text is missing in places.
+- **Clean-up:** the template demo pages are still in `app/pages/` but are switched off by `ignore` in `nuxt.config.ts`, so they are not on the site. Image `alt` text is missing in places.
 
 ## If something goes wrong
 

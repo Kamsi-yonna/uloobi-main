@@ -12,6 +12,16 @@ export default defineNuxtConfig({
 
   pages: true,
 
+  // Template demo pages: kept in the project, left out of the site
+  ignore: [
+    'app/pages/images.vue',
+    'app/pages/login.vue',
+    'app/pages/logout.vue',
+    'app/pages/secret-page.vue',
+    'app/pages/toasts.vue',
+    'app/pages/mockups/**'
+  ],
+
   css: [
     '~/assets/css/webflow/webflow.css',
     '~/assets/css/webflow/webflow-head.css',

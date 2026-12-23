@@ -17,7 +17,7 @@
 </div>
 <div class="footer-form-wrapper cc-hide">
 <div class="form-block-2 w-form w-form-loading">
-<form aria-label="Email Form" class="form-2" data-name="Email Form" data-turnstile-sitekey="0x4AAAAAAAQTptj2So4dx43e" data-wf-element-id="849ef67c-11f6-ccfc-203d-c46477179e15" data-wf-page-id="6af33cb674d003fde3144211" data-wf-turnstile-reset="true" id="email-form" method="get" name="email-form">
+<form aria-label="Email Form" class="form-2" data-name="Email Form" data-wf-element-id="849ef67c-11f6-ccfc-203d-c46477179e15" data-wf-page-id="6af33cb674d003fde3144211" id="email-form" method="get" name="email-form">
 <div class="footer-form-field-wrapper">
 <input class="footer-form-field w-input" data-name="Name" id="Name-3" maxlength="256" name="Name" placeholder="Name" type="text"/><input class="footer-form-field w-input" data-name="Email" id="Email-3" maxlength="256" name="Email" placeholder="Email" required="" type="email"/><input class="footer-form-field w-input" data-name="Phone" id="Phone-3" maxlength="256" name="Phone" placeholder="Phone" type="tel"/>
 </div>

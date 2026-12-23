@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Forms</title>
+</head>
+<body>
+<!-- Nobody visits this page. Netlify reads it on each deploy to learn which forms and fields the site
+     has. Keep the names the same as in app/pages/contact.vue. -->
+<form name="quick-message" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="quick-message">
+  <input type="hidden" name="subject">
+  <input name="bot-field">
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <input type="tel" name="WhatsApp">
+  <input type="text" name="Project type">
+  <textarea name="message"></textarea>
+</form>
+<form name="full-project-brief" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="full-project-brief">
+  <input type="hidden" name="subject">
+  <input name="bot-field">
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <input type="tel" name="WhatsApp">
+  <input type="text" name="Project type">
+  <input type="text" name="Project location">
+  <input type="text" name="Property stage">
+  <input type="text" name="Services needed">
+  <input type="text" name="Approximate size">
+  <input type="text" name="Budget range">
+  <input type="text" name="Target start date">
+  <input type="text" name="How they heard">
+  <textarea name="message"></textarea>
+  <input type="file" name="Plans or photos">
+</form>
+</body>
+</html>
