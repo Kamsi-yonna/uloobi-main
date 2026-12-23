@@ -24,15 +24,15 @@
 <NetlifyForm name="quick-message" subject="New quick message">
 <div class="contact-row-single">
 <div class="contact-field-block">
-<label class="contact-label-text" for="q-name">Your name</label><input class="contact-input-field w-input" id="q-name" maxlength="256" name="name" autocomplete="name" placeholder="Example text" required="" type="text"/>
+<label class="contact-label-text" for="q-name">Your name</label><input class="contact-input-field w-input" id="q-name" maxlength="256" name="name" autocomplete="name" placeholder="Your name" required="" type="text"/>
 </div>
 <div class="contact-field-block">
-<label class="contact-label-text" for="q-email">Email</label><input class="contact-input-field w-input" id="q-email" maxlength="256" name="email" autocomplete="email" placeholder="Example text" required="" type="email"/>
+<label class="contact-label-text" for="q-email">Email</label><input class="contact-input-field w-input" id="q-email" maxlength="256" name="email" autocomplete="email" placeholder="you@example.com" required="" type="email"/>
 </div>
 </div>
 <div class="contact-row-single">
 <div class="contact-field-block">
-<label class="contact-label-text" for="q-whatsapp">WhatsApp number</label><input class="contact-input-field w-input" id="q-whatsapp" maxlength="256" name="WhatsApp" placeholder="Example text" type="tel"/>
+<label class="contact-label-text" for="q-whatsapp">WhatsApp number</label><input class="contact-input-field w-input" id="q-whatsapp" maxlength="256" name="WhatsApp" placeholder="0801 234 5678" type="tel"/>
 </div>
 <div class="contact-field-block">
 <label class="contact-label-text" for="q-type">Project type</label><select class="contact-input-field w-select" id="q-type" name="Project type">
@@ -61,15 +61,15 @@
 <NetlifyForm name="full-project-brief" subject="New project brief">
 <div class="contact-row-block">
 <div class="contact-field-block">
-<label class="contact-label-text" for="f-name">Your name</label><input class="contact-input-field w-input" id="f-name" maxlength="256" name="name" autocomplete="name" placeholder="Example text" required="" type="text"/>
+<label class="contact-label-text" for="f-name">Your name</label><input class="contact-input-field w-input" id="f-name" maxlength="256" name="name" autocomplete="name" placeholder="Your name" required="" type="text"/>
 </div>
 <div class="contact-field-block">
-<label class="contact-label-text" for="f-email">Email</label><input class="contact-input-field w-input" id="f-email" maxlength="256" name="email" autocomplete="email" placeholder="Example text" required="" type="email"/>
+<label class="contact-label-text" for="f-email">Email</label><input class="contact-input-field w-input" id="f-email" maxlength="256" name="email" autocomplete="email" placeholder="you@example.com" required="" type="email"/>
 </div>
 </div>
 <div class="contact-row-block">
 <div class="contact-field-block">
-<label class="contact-label-text" for="f-whatsapp">WhatsApp number</label><input class="contact-input-field w-input" id="f-whatsapp" maxlength="256" name="WhatsApp" placeholder="Example text" type="tel"/>
+<label class="contact-label-text" for="f-whatsapp">WhatsApp number</label><input class="contact-input-field w-input" id="f-whatsapp" maxlength="256" name="WhatsApp" placeholder="0801 234 5678" type="tel"/>
 </div>
 <div class="contact-field-block">
 <label class="contact-label-text" for="f-type">Project type</label><select class="contact-input-field w-select" id="f-type" name="Project type">
@@ -89,7 +89,7 @@
 </div>
 <div class="contact-row-block">
 <div class="contact-field-block">
-<label class="contact-label-text" for="f-location">Project location (city and state)</label><input class="contact-input-field w-input" id="f-location" maxlength="256" name="Project location" placeholder="Example text" type="text"/>
+<label class="contact-label-text" for="f-location">Project location (city and state)</label><input class="contact-input-field w-input" id="f-location" maxlength="256" name="Project location" placeholder="For example, Lekki, Lagos" type="text"/>
 </div>
 <div class="contact-field-block">
 <label class="contact-label-text" for="f-stage">Property stage</label><select class="contact-input-field w-select" id="f-stage" name="Property stage">

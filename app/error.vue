@@ -1,52 +1,29 @@
-<template>
-  <div
-    class="relative container mx-auto h-full min-h-screen space-y-4 px-4 py-20 pt-5"
-  >
-    <div>
-      <div class="text-4xl font-bold">
-        {{ error.statusCode }} - Error Page - Nuxt4:SSR:Boilerplate
-      </div>
-      <div class="text-2xl leading-none text-gray-700">
-        {{ error.statusMessage }}
-      </div>
-    </div>
-
-    <div class="mt-[50%] flex space-x-2">
-      <NuxtLink class="btn text-white btn-primary btn-sm" to="/">
-        Home
-      </NuxtLink>
-      <button
-        class="btn text-white btn-sm btn-success"
-        @click="handleClearError"
-      >
-        Clear Error
-      </button>
-      <button
-        class="btn text-white btn-secondary btn-sm"
-        @click="clearError({ redirect: '/unknown-page' })"
-      >
-        Unknown Page
-      </button>
-    </div>
-
-    <div class="flex items-center space-x-1">
-      <span>Error Details</span>
-      <span class="badge badge-sm badge-accent">from-server</span>
-      <span>:</span>
-    </div>
-    <div class="mockup-code">
-      <pre>{{ error }}</pre>
-    </div>
-  </div>
-</template>
-
 <script setup lang="ts">
-defineProps({
-  error: {
-    default: () => new Error('An error message'),
-    type: Object
-  }
-})
+// Shown for wrong links (404) and when something breaks.
+const props = defineProps<{ error: { statusCode?: number } }>()
 
-const handleClearError = () => clearError({ redirect: '/' })
+const notFound = computed(() => props.error?.statusCode === 404)
+
+useSeoMeta({
+  title: () => `${notFound.value ? 'Page not found' : 'Something went wrong'} | Ulo Obi Studio`,
+  robots: 'noindex'
+})
 </script>
+
+<template>
+  <NuxtLayout name="default">
+    <section class="section">
+      <div class="container error-page-block">
+        <h1 class="heading-section">
+          {{ notFound ? 'This page does not exist.' : 'Something went wrong.' }}
+        </h1>
+        <p class="text-body error-page-text">
+          {{ notFound
+            ? 'The link may be old or mistyped. Head back home, or see our work in the portfolio.'
+            : 'Something broke on our end. Try again in a moment, or email hello@uloobi.com.' }}
+        </p>
+        <AppButton text="Back home" to="/" />
+      </div>
+    </section>
+  </NuxtLayout>
+</template>
