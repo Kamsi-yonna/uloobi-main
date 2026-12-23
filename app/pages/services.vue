@@ -15,7 +15,7 @@
             </p>
 </div>
 <div class="img-frame-block img-frame-wide">
-<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/project-lewa-kitchen-2.png"/>
+<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/project-lewa-kitchen-2.webp"/>
 </div>
 </div>
 </section>
@@ -291,10 +291,10 @@
 <SharedCard num="02" title="Commercial"
   body="Offices, showrooms, retail and co-working spaces that look right and work hard." />
 <div class="img-frame-block img-frame-dark card-img">
-<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/l.jpg"/>
+<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/l.webp"/>
 </div>
 <div class="img-frame-block img-frame-dark card-img">
-<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/k.jpg"/>
+<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/k.webp"/>
 </div>
 <SharedCard num="03" title="Hospitality"
   body="Restaurants, lounges, hotels and short-let apartments with an atmosphere guests remember." />
@@ -353,7 +353,7 @@
                 personally.
               </p>
 <div class="img-frame-block img-frame-portrait">
-<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/project-lewa-kitchen-2.png"/>
+<img alt="" class="img-fill-block" loading="lazy" src="/assets/images/project-lewa-kitchen-2.webp"/>
 </div>
 </div>
 <div class="services-faq-list">

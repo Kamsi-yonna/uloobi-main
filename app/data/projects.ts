@@ -47,14 +47,14 @@ export const projects: Project[] = [
       "Fluted wall slats and recessed linear ceiling lighting",
       "Floating taupe satin-lacquer media wall with espresso top"
     ],
-    image: "/assets/projects/project-bcl/b-2.png",
+    image: "/assets/projects/project-bcl/b-2.webp",
     thumbnail: null,
     gallery: [
-      "/assets/projects/project-bcl/b-2.png",
-      "/assets/projects/project-bcl/a-2.png",
-      "/assets/projects/project-bcl/a-1.png",
-      "/assets/projects/project-bcl/malee-lr-5.png",
-      "/assets/projects/project-bcl/b-1.png"
+      "/assets/projects/project-bcl/b-2.webp",
+      "/assets/projects/project-bcl/a-2.webp",
+      "/assets/projects/project-bcl/a-1.webp",
+      "/assets/projects/project-bcl/malee-lr-5.webp",
+      "/assets/projects/project-bcl/b-1.webp"
     ]
   },
   {
@@ -77,11 +77,11 @@ export const projects: Project[] = [
       "A recessed, shaded ground floor with covered parking",
       "A rooftop terrace with greenery"
     ],
-    image: "/assets/projects/oakmont-apartments/final-second-1.jpg",
-    thumbnail: "/assets/projects/oakmont-apartments/final-first-1.jpg",
+    image: "/assets/projects/oakmont-apartments/final-second-1.webp",
+    thumbnail: "/assets/projects/oakmont-apartments/final-first-1.webp",
     gallery: [
-      "/assets/projects/oakmont-apartments/final-second-1.jpg",
-      "/assets/projects/oakmont-apartments/final-first-1.jpg"
+      "/assets/projects/oakmont-apartments/final-second-1.webp",
+      "/assets/projects/oakmont-apartments/final-first-1.webp"
     ]
   },
   {
@@ -98,16 +98,16 @@ export const projects: Project[] = [
       "This modern kitchen design was crafted to create a stylish and functional space that embodies contemporary elegance. Key features include sleek glass cabinets that enhance the sense of openness and light, paired with a stunning kitchen island topped with luxurious marble. The island serves as both a preparation area and a casual dining spot, comfortably accommodating four guests. Thoughtful lighting design highlights the kitchen’s features, creating an inviting atmosphere perfect for both cooking and entertaining. This project showcases how modern elements can come together to create a cohesive and sophisticated culinary environment."
     ],
     keyElements: [],
-    image: "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-2.png",
-    thumbnail: "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-2.png",
+    image: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689784/project_lewa_kitchen_2.png",
+    thumbnail: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689784/project_lewa_kitchen_2.png",
     gallery: [
-      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-5.png",
-      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-6.png",
-      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-4.png",
-      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-1.png",
-      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-2.png",
-      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-7.png",
-      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-3.png"
+      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-5.webp",
+      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-6.webp",
+      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-4.webp",
+      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-1.webp",
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689784/project_lewa_kitchen_2.png",
+      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-7.webp",
+      "/assets/projects/project-lewa-iwe-kitchen/project-lewa-kitchen-3.webp"
     ]
   },
   {
@@ -124,15 +124,15 @@ export const projects: Project[] = [
       "My client had an existing building which he needed to make adjustments to. The main problem they had was taking the original workshop design and giving the facade a make-over to look more like a home. The building was placed close to the site and and so the side of the building had to function as the front entrance of the house. I was tasked to model the original building on sketchup according to pictures sent and then come up with possible solutions to making the building look and feel more like a home. I started by getting as much details about the existing design so as to have an accurate 3d model. Once the model was done and approved, we proceeded to rendering and adding realistic materials and textures to the facade. I created realistic 3D images of the project on Lumion to give him a a better idea of how the building would look once constructed."
     ],
     keyElements: [],
-    image: "/assets/projects/texas-home-renovation/texas-renovation-5.png",
-    thumbnail: "/assets/projects/texas-home-renovation/texas-renovation-5.png",
+    image: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689754/texas_renovation_5.png",
+    thumbnail: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689754/texas_renovation_5.png",
     gallery: [
-      "/assets/projects/texas-home-renovation/texas-renovation-4.png",
-      "/assets/projects/texas-home-renovation/texas-renovation-3.png",
-      "/assets/projects/texas-home-renovation/texas-renovation-1.png",
-      "/assets/projects/texas-home-renovation/texas-renovation-2.png",
-      "/assets/projects/texas-home-renovation/texas-renovation-5.png",
-      "/assets/projects/texas-home-renovation/texas-renovation-6.png"
+      "/assets/projects/texas-home-renovation/texas-renovation-4.webp",
+      "/assets/projects/texas-home-renovation/texas-renovation-3.webp",
+      "/assets/projects/texas-home-renovation/texas-renovation-1.webp",
+      "/assets/projects/texas-home-renovation/texas-renovation-2.webp",
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689754/texas_renovation_5.png",
+      "/assets/projects/texas-home-renovation/texas-renovation-6.webp"
     ]
   },
   {
@@ -150,12 +150,12 @@ export const projects: Project[] = [
       "With several design options given we were both able to conclude. We were both satisfied with the final outcome of the task, I also provided a few working drawings for the space and useful information on some of the materials used in the design"
     ],
     keyElements: [],
-    image: "/assets/projects/the-wine-catcher/wine-catcher-3.png",
-    thumbnail: "/assets/projects/the-wine-catcher/wine-catcher-3.png",
+    image: "/assets/projects/the-wine-catcher/wine-catcher-3.webp",
+    thumbnail: "/assets/projects/the-wine-catcher/wine-catcher-3.webp",
     gallery: [
-      "/assets/projects/the-wine-catcher/wine-catcher-1.png",
-      "/assets/projects/the-wine-catcher/wine-catcher-2.png",
-      "/assets/projects/the-wine-catcher/wine-catcher-3.png"
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689817/wine_catcher_1.png",
+      "/assets/projects/the-wine-catcher/wine-catcher-2.webp",
+      "/assets/projects/the-wine-catcher/wine-catcher-3.webp"
     ]
   },
   {
@@ -172,13 +172,13 @@ export const projects: Project[] = [
       "The real estate company sought to develop a series of design concepts to attract potential clients and investors. I was tasked with creating modern interior designs for key spaces, including the bedroom, kitchen, and living room/dining area. Each design emphasized a harmonious blend of colors and materials that exude elegance while fostering a sense of comfort. The goal was to present inviting environments that resonate with prospective buyers, showcasing the potential of the properties in a visually appealing manner."
     ],
     keyElements: [],
-    image: "/assets/projects/project-lewa-iwe-ii/project-lewaii-4.png",
-    thumbnail: "/assets/projects/project-lewa-iwe-ii/project-lewaii-2.png",
+    image: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689744/project-lewaII_4.png",
+    thumbnail: "/assets/projects/project-lewa-iwe-ii/project-lewaii-2.webp",
     gallery: [
-      "/assets/projects/project-lewa-iwe-ii/project-lewaii-1.png",
-      "/assets/projects/project-lewa-iwe-ii/project-lewaii-3.png",
-      "/assets/projects/project-lewa-iwe-ii/project-lewaii-2.png",
-      "/assets/projects/project-lewa-iwe-ii/project-lewaii-4.png"
+      "/assets/projects/project-lewa-iwe-ii/project-lewaii-1.webp",
+      "/assets/projects/project-lewa-iwe-ii/project-lewaii-3.webp",
+      "/assets/projects/project-lewa-iwe-ii/project-lewaii-2.webp",
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689744/project-lewaII_4.png"
     ]
   },
   {
@@ -195,15 +195,15 @@ export const projects: Project[] = [
       "The real estate company sought to develop a series of design concepts to attract potential clients and investors. I was tasked with creating modern interior designs for key spaces, including the bedroom, kitchen, and living room/dining area. Each design emphasized a harmonious blend of colors and materials that exude elegance while fostering a sense of comfort. The goal was to present inviting environments that resonate with prospective buyers, showcasing the potential of the properties in a visually appealing manner."
     ],
     keyElements: [],
-    image: "/assets/projects/project-lewa-iwe/project-lewa-iwe-4.jpg",
-    thumbnail: "/assets/projects/project-lewa-iwe/project-lewa-iwe-1.jpg",
+    image: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689737/project_lewa-iwe_4.jpg",
+    thumbnail: "/assets/projects/project-lewa-iwe/project-lewa-iwe-1.webp",
     gallery: [
-      "/assets/projects/project-lewa-iwe/project-lewa-iwe-2.jpg",
-      "/assets/projects/project-lewa-iwe/project-lewa-iwe-4.jpg",
-      "/assets/projects/project-lewa-iwe/project-lewa-iwe-6.jpg",
-      "/assets/projects/project-lewa-iwe/project-lewa-iwe-3.jpg",
-      "/assets/projects/project-lewa-iwe/project-lewa-iwe-1.jpg",
-      "/assets/projects/project-lewa-iwe/project-lewa-iwe-5.jpg"
+      "/assets/projects/project-lewa-iwe/project-lewa-iwe-2.webp",
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689737/project_lewa-iwe_4.jpg",
+      "/assets/projects/project-lewa-iwe/project-lewa-iwe-6.webp",
+      "/assets/projects/project-lewa-iwe/project-lewa-iwe-3.webp",
+      "/assets/projects/project-lewa-iwe/project-lewa-iwe-1.webp",
+      "/assets/projects/project-lewa-iwe/project-lewa-iwe-5.webp"
     ]
   },
   {
@@ -220,13 +220,13 @@ export const projects: Project[] = [
       "The kitchen is often considered the heart of the home, and my client wanted to infuse their space with vibrant color while maintaining a sense of harmony. Tasked with designing cabinet options in blue and green shades, I embraced the challenge of balancing aesthetics with functionality. In a space where every element matters, the cabinets needed to be both visually striking and practical for everyday use. The goal was to create an inviting atmosphere that reflected the client's personality without overwhelming the room. This project highlighted the importance of thoughtful design choices, where each color and detail contributed to a cohesive and beautiful kitchen."
     ],
     keyElements: [],
-    image: "/assets/projects/project-elena/scene-4-1.png",
+    image: "/assets/projects/project-elena/scene-4-1.webp",
     thumbnail: null,
     gallery: [
-      "/assets/projects/project-elena/scene-4-1.png",
-      "/assets/projects/project-elena/scene-2.png",
-      "/assets/projects/project-elena/scene-3.png",
-      "/assets/projects/project-elena/scene-4.png"
+      "/assets/projects/project-elena/scene-4-1.webp",
+      "/assets/projects/project-elena/scene-2.webp",
+      "/assets/projects/project-elena/scene-3.webp",
+      "/assets/projects/project-elena/scene-4.webp"
     ]
   },
   {
@@ -249,16 +249,16 @@ export const projects: Project[] = [
       "A warm timber core against clean white planes",
       "A stepped, softly lit approach that makes arriving part of the experience"
     ],
-    image: "/assets/projects/project-rona/villa1.jpg",
-    thumbnail: "/assets/projects/project-rona/villa5.jpg",
+    image: "/assets/projects/project-rona/villa1.webp",
+    thumbnail: "/assets/projects/project-rona/villa5.webp",
     gallery: [
-      "/assets/projects/project-rona/villa4.jpg",
-      "/assets/projects/project-rona/villa2.jpg",
-      "/assets/projects/project-rona/villa3.jpg",
-      "/assets/projects/project-rona/villa1.jpg",
-      "/assets/projects/project-rona/villa5.jpg"
+      "/assets/projects/project-rona/villa4.webp",
+      "/assets/projects/project-rona/villa2.webp",
+      "/assets/projects/project-rona/villa3.webp",
+      "/assets/projects/project-rona/villa1.webp",
+      "/assets/projects/project-rona/villa5.webp"
     ],
-    video: "/assets/projects/project-rona/villa-animation.mp4"
+    video: "https://res.cloudinary.com/hbtdklni/video/upload/v1796700382/villa_animation.mp4"
   },
   {
     slug: "project-tropicana",
@@ -280,16 +280,16 @@ export const projects: Project[] = [
       "A bold entrance canopy lined with timber",
       "A textured stone wall and warm timber gate at the boundary"
     ],
-    image: "/assets/projects/project-tropicana/project-tropicana-3.jpg",
-    thumbnail: "/assets/projects/project-tropicana/project-tropicana-1.jpg",
+    image: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689762/project_tropicana_3.jpg",
+    thumbnail: "/assets/projects/project-tropicana/project-tropicana-1.webp",
     gallery: [
-      "/assets/projects/project-tropicana/project-tropicana-4.jpg",
-      "/assets/projects/project-tropicana/project-tropicana-8.jpg",
-      "/assets/projects/project-tropicana/project-tropicana-1.jpg",
-      "/assets/projects/project-tropicana/project-tropicana-3.jpg",
-      "/assets/projects/project-tropicana/project-tropicana-9.jpg",
-      "/assets/projects/project-tropicana/project-tropicana-7.jpg",
-      "/assets/projects/project-tropicana/project-tropicana-5.jpg"
+      "/assets/projects/project-tropicana/project-tropicana-4.webp",
+      "/assets/projects/project-tropicana/project-tropicana-8.webp",
+      "/assets/projects/project-tropicana/project-tropicana-1.webp",
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689762/project_tropicana_3.jpg",
+      "/assets/projects/project-tropicana/project-tropicana-9.webp",
+      "/assets/projects/project-tropicana/project-tropicana-7.webp",
+      "/assets/projects/project-tropicana/project-tropicana-5.webp"
     ]
   },
   {
@@ -311,17 +311,17 @@ export const projects: Project[] = [
       "Airy space filled with light",
       "Wood furniture and wood accents"
     ],
-    image: "/assets/projects/project-elan/project-elan-8.png",
-    thumbnail: "/assets/projects/project-elan/project-elan-8.png",
+    image: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689780/Project-elan_8.png",
+    thumbnail: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689780/Project-elan_8.png",
     gallery: [
-      "/assets/projects/project-elan/project-elan-6.png",
-      "/assets/projects/project-elan/project-elan-5.png",
-      "/assets/projects/project-elan/project-elan-8.png",
-      "/assets/projects/project-elan/project-elan-7.png",
-      "/assets/projects/project-elan/project-elan-9.png",
-      "/assets/projects/project-elan/project-elan-3.png",
-      "/assets/projects/project-elan/project-elan-4.png",
-      "/assets/projects/project-elan/project-elan-1.png"
+      "/assets/projects/project-elan/project-elan-6.webp",
+      "/assets/projects/project-elan/project-elan-5.webp",
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689780/Project-elan_8.png",
+      "/assets/projects/project-elan/project-elan-7.webp",
+      "/assets/projects/project-elan/project-elan-9.webp",
+      "/assets/projects/project-elan/project-elan-3.webp",
+      "/assets/projects/project-elan/project-elan-4.webp",
+      "/assets/projects/project-elan/project-elan-1.webp"
     ]
   },
   {
@@ -344,10 +344,10 @@ export const projects: Project[] = [
       "Large glazed openings that connect the living spaces to the garden",
       "A planted frontage that softens the boundary"
     ],
-    image: "/assets/projects/project-m4/project-m4.jpg",
-    thumbnail: "/assets/projects/project-m4/project-m4.jpg",
+    image: "/assets/projects/project-m4/project-m4.webp",
+    thumbnail: "/assets/projects/project-m4/project-m4.webp",
     gallery: [
-      "/assets/projects/project-m4/project-m4.jpg"
+      "/assets/projects/project-m4/project-m4.webp"
     ]
   },
   {
@@ -371,12 +371,12 @@ export const projects: Project[] = [
       "Layered pendant and floor lighting for evening calm",
       "A wardrobe and media wall with a timber detail"
     ],
-    image: "/assets/projects/project-kuch/3.jpg",
-    thumbnail: "/assets/projects/project-kuch/1.jpg",
+    image: "https://res.cloudinary.com/hbtdklni/image/upload/v1794689730/3.jpg",
+    thumbnail: "/assets/projects/project-kuch/1.webp",
     gallery: [
-      "/assets/projects/project-kuch/1.jpg",
-      "/assets/projects/project-kuch/2.jpg",
-      "/assets/projects/project-kuch/3.jpg"
+      "/assets/projects/project-kuch/1.webp",
+      "/assets/projects/project-kuch/2.webp",
+      "https://res.cloudinary.com/hbtdklni/image/upload/v1794689730/3.jpg"
     ]
   }
 ]

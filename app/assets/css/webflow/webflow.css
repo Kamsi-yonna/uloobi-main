@@ -2680,7 +2680,7 @@ img {
 }
 
 .home-hero-img-wrap {
-  background-image: url("/assets/images/b-1.png");
+  background-image: url("/assets/images/b-1.webp");
   background-position: 50% 100%;
   background-size: cover;
   width: 70%;
@@ -2969,7 +2969,7 @@ img {
 }
 
 .home-work-img-block {
-  background-image: url("/assets/images/l.jpg");
+  background-image: url("/assets/images/l.webp");
   background-position: 30%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -3118,7 +3118,7 @@ img {
 .home-title-outer-wrap {
   grid-column-gap: 20px;
   grid-row-gap: 20px;
-  background-image: url("/assets/images/k.jpg");
+  background-image: url("/assets/images/k.webp");
   background-position: 100%;
   background-repeat: no-repeat;
   background-size: 250% 100%;

@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
         &#8592;
       </button>
 
-      <img :key="src" class="lightbox-img" :src="src" :alt="alt ? `${alt}, image ${index + 1}` : ''" />
+      <img :key="src" class="lightbox-img" :src="cloudinaryImg(src ?? '', 2560, 'auto:best')" :alt="alt ? `${alt}, image ${index + 1}` : ''" />
 
       <button v-if="count > 1" type="button" class="lightbox-btn lightbox-next" aria-label="Next image" @click="go(1)">
         &#8594;

@@ -2,7 +2,10 @@
 //
 //   1. Reads the CMS export  cms/projects.csv   (Webflow > CMS > Projects > Export)
 //   2. Rewrites              app/data/projects.ts
-//   3. Downloads any project image / video not already in public/assets/projects/
+//   3. Turns every PNG / JPG in public/assets/ into one compressed .webp, and removes the PNG / JPG
+//   4. Downloads any project photo not already in public/assets/projects/ (also as .webp)
+//
+// Cloudinary links are never downloaded: Cloudinary compresses them (app/composables/useCloudinary.ts).
 //
 // It also runs by itself every time you start `pnpm dev` or run `pnpm generate`
 // (see modules/sync-cms.mjs), so after exporting a new CSV you only restart dev.
@@ -12,8 +15,8 @@
 //   pnpm sync --no-images           data only, skip downloads
 //
 // app/data/projects.ts is generated: change the text in Webflow, not in that file.
-import { readFileSync, writeFileSync, existsSync, statSync, mkdirSync } from 'node:fs'
-import { dirname, resolve } from 'node:path'
+import { readFileSync, writeFileSync, existsSync, statSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
+import { dirname, join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 // ---------- CSV ----------
@@ -95,26 +98,36 @@ const FOOTER = `
 export const getProject = (slug: string) => projects.find(p => p.slug === slug)
 `
 
+const IMAGE = /\.(png|jpe?g)$/i
+const isCloudinary = url => url.includes('res.cloudinary.com/')
+const stem = url => fileName(url).replace(/\.[^.]+$/, '')
+const links = text => (text || '').split(/[\s;,]+/).filter(u => u.startsWith('http'))
+
 // ---------- step 1: CSV -> projects + download list ----------
 function readProjects(csvPath) {
   const rows = parseCsv(readFileSync(csvPath, 'utf8')).filter(r => r.Slug)
   const downloads = []; const seen = new Set()
-  const local = (slug, url) => {
+  const local = (slug, url, onCloudinary = {}) => {
     if (!url) return null
-    const path = `/assets/projects/${slug}/${fileName(url)}`
+    if (isCloudinary(url)) return url
+    if (onCloudinary[stem(url)]) return onCloudinary[stem(url)] // same photo is on Cloudinary: use that one
+    const path = `/assets/projects/${slug}/${fileName(url).replace(IMAGE, '.webp')}`
     if (!seen.has(path)) { seen.add(path); downloads.push({ url, dest: `public${path}` }) }
     return path
   }
   const projects = rows.map((r) => {
     const slug = r.Slug
     const { paragraphs, keys } = splitDescription(r.Description)
+    const media = r['featured image link'] || r['Video url'] || '' // Rona keeps its video in "featured image link"
+    const isVideo = /\.(mp4|webm)(\?|$)/i.test(media)
+    const extra = links(r['Gallery links']) // optional CMS text field: Cloudinary links, one per line
+    const onCloudinary = Object.fromEntries([...extra, ...(isVideo ? [] : links(media))].filter(isCloudinary).map(u => [stem(u), u]))
     const gallery = []
-    for (const u of (r['Project media (webflow multi image)'] || '').split(';').map(s => s.trim()).filter(Boolean)) {
-      const p = local(slug, u); if (!gallery.includes(p)) gallery.push(p)
+    for (const u of [...(r['Project media (webflow multi image)'] || '').split(';').map(s => s.trim()).filter(Boolean), ...extra]) {
+      const p = local(slug, u, onCloudinary); if (!gallery.includes(p)) gallery.push(p)
     }
     const date = r['Project date'] ? new Date(r['Project date']).toISOString().slice(0, 10) : null
-    const media = r['featured image link'] || r['Video url'] || '' // Rona keeps its video in "featured image link"
-    const video = /\.(mp4|webm)(\?|$)/i.test(media) ? local(slug, media) : null
+    const video = isVideo ? local(slug, media) : null
     return {
       slug, name: r.Name, index: Number(r.index) || 0,
       type: r['Project type'] || null, location: r.Location || null,
@@ -122,22 +135,47 @@ function readProjects(csvPath) {
       sortOrder: r['Sort order'] === '' ? null : Number(r['Sort order']),
       showInPortfolio: r['show in portfolio'] === 'true',
       description: paragraphs, keyElements: keys,
-      image: local(slug, r['Featured image']),
-      thumbnail: local(slug, r['Thumbnail image (cloudinary)']),
+      image: local(slug, r['Featured image'] || (isVideo ? '' : media), onCloudinary),
+      thumbnail: local(slug, r['Thumbnail image (cloudinary)'], onCloudinary),
       gallery, ...(video ? { video } : {}),
     }
   }).sort((a, b) => a.index - b.index)
   return { projects, downloads }
 }
 
-// ---------- step 3: download what is missing ----------
+// ---------- compress ----------
+let sharp
+async function toWebp(input) { // up to 1920px wide
+  sharp ??= (await import('sharp')).default
+  return sharp(input).rotate().resize({ width: 1920, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer()
+}
+
+// ---------- step 3: photo.png -> photo.webp ----------
+async function convertImages(root, log) {
+  const files = ['public/assets/images', 'public/assets/projects'].map(d => resolve(root, d)).filter(d => existsSync(d))
+    .flatMap(d => readdirSync(d, { recursive: true }).map(f => join(d, f))).filter(f => IMAGE.test(f))
+  if (!files.length) return
+  log(`[sync] compressing ${files.length} images to .webp...`)
+  let before = 0; let after = 0
+  for (const file of files) {
+    const original = readFileSync(file)
+    const data = await toWebp(original)
+    writeFileSync(file.replace(IMAGE, '.webp'), data)
+    rmSync(file) // only once the .webp is saved
+    before += original.length; after += data.length
+  }
+  log(`[sync] compressed: ${(before / 1e6).toFixed(1)} MB -> ${(after / 1e6).toFixed(1)} MB`)
+}
+
+// ---------- step 4: download what is missing ----------
 async function download({ url, dest }, root) {
   const file = resolve(root, dest)
   if (existsSync(file) && statSync(file).size > 0) return 'have'
   const res = await fetch(url, { signal: AbortSignal.timeout(60_000) })
   if (!res.ok) throw new Error(`HTTP ${res.status}`)
   mkdirSync(dirname(file), { recursive: true })
-  writeFileSync(file, Buffer.from(await res.arrayBuffer()))
+  const data = Buffer.from(await res.arrayBuffer())
+  writeFileSync(file, file.endsWith('.webp') ? await toWebp(data) : data)
   return 'got'
 }
 
@@ -154,6 +192,7 @@ export async function sync({ root = process.cwd(), csv, images = true, log = con
 
   const failed = []
   if (images) {
+    await convertImages(root, log)
     let got = 0; let have = 0
     const queue = [...downloads]
     await Promise.all(Array.from({ length: 6 }, async () => {

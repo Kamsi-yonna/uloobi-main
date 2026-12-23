@@ -4,7 +4,7 @@
 <div class="home-hero-wrapper">
 <div class="home-hero-content-block">
 <div class="home-hero-img-wrap" data-w-id="96b7b0a2-2d01-9447-ef54-8c5fda324126">
-<img alt="" class="home-hero-img cc-hide" loading="lazy" src="/assets/images/b-1.png"/>
+<img alt="" class="home-hero-img cc-hide" loading="lazy" src="/assets/images/b-1.webp"/>
 <div class="home-reveal-anim-wrap">
 <div class="home-reveal-anim-block">
 <div class="home-revealer-one-block"></div>
@@ -241,7 +241,7 @@ Experience your space before construction begins through
 <source data-wf-ignore="true" src="https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6b1e4464abdff4fc0724e2d2_0_Fashion_Style_1280x720_webm.webm"/>
 </video>
 </div>
-<img alt="" class="home-work-inner-block" loading="lazy" src="/assets/images/project-lewa-kitchen-2.png"/>
+<img alt="" class="home-work-inner-block" loading="lazy" src="/assets/images/project-lewa-kitchen-2.webp"/>
 </div>
 </div>
 </div>

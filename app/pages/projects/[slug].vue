@@ -19,7 +19,7 @@ useSeoMeta({
   description,
   ogTitle: `${project.name} | Ulo Obi Studio`,
   ogDescription: description,
-  ogImage: heroImage,
+  ogImage: cloudinaryImg(heroImage, 1200),
 })
 
 // Full-view popup (components/modals/ImageLightbox.vue): the hero plus the gallery, no duplicates
@@ -46,7 +46,7 @@ const meta = [
         <p class="eyebrow-text">Portfolio</p>
       </div>
       <button type="button" class="img-frame-block img-frame-wide project-zoom" :aria-label="`View ${project!.name} full size`" @click="openLightbox(heroImage)">
-        <img class="img-fill-block" :alt="project!.name" :src="heroImage" />
+        <SiteImg class="img-fill-block" :alt="project!.name" :src="heroImage" />
       </button>
     </div>
   </section>
@@ -80,12 +80,12 @@ const meta = [
       <div class="portfolio-list">
         <div v-for="(img, i) in project!.gallery" :key="img" class="portfolio-item">
           <button type="button" class="portfolio-card-block project-zoom" :aria-label="`View image ${i + 1} full size`" @click="openLightbox(img)">
-            <img class="portfolio-card-img" :alt="`${project!.name}, image ${i + 1}`" loading="lazy" :src="img" />
+            <SiteImg class="portfolio-card-img" sizes="(max-width: 767px) 100vw, 50vw" :alt="`${project!.name}, image ${i + 1}`" loading="lazy" :src="img" />
           </button>
         </div>
         <div v-if="project!.video" class="portfolio-item">
           <div class="portfolio-card-block">
-            <video class="portfolio-card-img" :src="project!.video" autoplay loop muted playsinline />
+            <video class="portfolio-card-img" :src="cloudinaryVideo(project!.video)" autoplay loop muted playsinline />
           </div>
         </div>
       </div>

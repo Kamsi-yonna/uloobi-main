@@ -8,8 +8,10 @@ defineProps<{ project: Project }>()
 <template>
   <div class="portfolio-item w-dyn-item" role="listitem">
     <a class="portfolio-card-block w-inline-block" :href="`/projects/${project.slug}`">
-      <img
+      <SiteImg
         class="portfolio-card-img"
+        loading="lazy"
+        sizes="(max-width: 767px) 100vw, 50vw"
         :alt="project.name"
         :src="project.image ?? '/assets/images/placeholder.svg'"
       />

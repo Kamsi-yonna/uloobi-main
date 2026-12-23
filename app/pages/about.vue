@@ -11,7 +11,7 @@
             </p>
 </div>
 <div class="img-frame-block img-frame-wide">
-<img alt="Ulo Obi Design Studio, featured space" class="img-fill-block about-parallax-block" src="/assets/images/b-1.png"/>
+<img alt="Ulo Obi Design Studio, featured space" class="img-fill-block about-parallax-block" src="/assets/images/b-1.webp"/>
 </div>
 </div>
 </section>
@@ -45,10 +45,10 @@
 <div class="about-story-grid">
 <div class="about-stack-block">
 <div class="img-frame-block img-frame-portrait">
-<img alt="Ulo Obi Design Studio, interior" class="img-fill-block" src="/assets/images/b-1.png"/>
+<img alt="Ulo Obi Design Studio, interior" class="img-fill-block" src="/assets/images/b-1.webp"/>
 </div>
 <div class="img-frame-block about-square-frame about-float-block">
-<img alt="Ulo Obi Design Studio, detail" class="img-fill-block" src="/assets/images/uo-crimson-image.png"/>
+<img alt="Ulo Obi Design Studio, detail" class="img-fill-block" src="/assets/images/uo-crimson-image.webp"/>
 </div>
 </div>
 <div class="about-story-copy-block">
@@ -81,7 +81,7 @@
 <div class="about-card-content-block">
 <img alt="" loading="lazy" src="/assets/images/beige-logo.svg"/>
 </div>
-<img alt="" class="about-card-img" loading="eager" src="/assets/images/project-lewa-kitchen-2.png"/>
+<img alt="" class="about-card-img" loading="eager" src="/assets/images/project-lewa-kitchen-2.webp"/>
 </div>
 </div>
 </div>
@@ -165,7 +165,7 @@
 <SharedCard num="02" title="Practicality"
   body="Beauty has to be buildable, easy to maintain and right for the budget." />
 <div class="img-frame-block img-frame-dark card-img">
-<img alt="Ulo Obi Design Studio, material detail" class="img-fill-block" src="/assets/images/l.jpg"/>
+<img alt="Ulo Obi Design Studio, material detail" class="img-fill-block" src="/assets/images/l.webp"/>
 </div>
 <SharedCard num="03" title="Detail"
   body="Light, joints, proportions and finishes are where a space starts to feel complete." />
@@ -194,10 +194,10 @@
 </div>
 <div class="about-duo-block">
 <div class="img-frame-block about-land-block">
-<img alt="Ulo Obi Design Studio, design process" class="img-fill-block" src="/assets/images/project-lewa-kitchen-2.png"/>
+<img alt="Ulo Obi Design Studio, design process" class="img-fill-block" src="/assets/images/project-lewa-kitchen-2.webp"/>
 </div>
 <div class="img-frame-block about-land-block">
-<img alt="Ulo Obi Design Studio, finished space" class="img-fill-block" src="/assets/images/k.jpg"/>
+<img alt="Ulo Obi Design Studio, finished space" class="img-fill-block" src="/assets/images/k.webp"/>
 </div>
 </div>
 </div>
@@ -233,7 +233,7 @@
 </div>
 </div>
 <div class="img-frame-block img-frame-portrait about-founder-img">
-<img alt="Kamsiyonna Etiobi, Founder and Principal Designer" class="img-fill-block" src="/assets/images/kamsiyonna.png"/>
+<img alt="Kamsiyonna Etiobi, Founder and Principal Designer" class="img-fill-block" src="/assets/images/kamsiyonna.webp"/>
 </div>
 </div>
 </div>

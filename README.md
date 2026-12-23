@@ -36,6 +36,9 @@ Optional: `pnpm lint:fix` and `pnpm typecheck` tidy the code and look for mistak
 - **Webflow is the source for the project text and images.** Edit them there, export the CSV, run `pnpm sync`.
 - `pnpm sync` does two things: it rewrites `app/data/projects.ts` from the CSV, and it downloads any project image or video that is not in `public/assets/projects/` yet. Files already there are skipped.
 - Every page reads from `app/data/projects.ts`: Home "Featured projects", Portfolio, and `/projects/<slug>`. Changing a project's slug in the CMS changes its address.
+- **Photos on Cloudinary (best for new projects):** paste the plain Cloudinary link in the CMS. The site asks Cloudinary for a compressed copy in the right size, so nothing is downloaded. The main photo goes in "featured image link" (leave "Featured image" empty). For the gallery, add a plain text field called `Gallery links` and put one link per line. A Cloudinary link also replaces a Webflow photo with the same file name.
+- **All other photos:** `pnpm sync` turns any PNG or JPG in `public/assets/` into one `.webp` (up to 1920px wide) and removes the PNG or JPG. To replace a photo, drop the new PNG or JPG in with the same name and run `pnpm sync`. In the code, always point to the `.webp`.
+- In pages, show project photos with `<SiteImg>` instead of `<img>`.
 - **Portfolio order and visibility:** the CMS "Sort order" and "show in portfolio" fields. It shows 8 per page (`PORTFOLIO_PER_PAGE` in `app/composables/useProjects.ts`).
 - **Which projects feature on Home:** `app/data/home-featured.ts`. It lists project slugs for the left and right columns.
 - If `pnpm sync` prints "empty in the CMS", those projects have blank fields (location, description, gallery...). Fill them in Webflow and export again.

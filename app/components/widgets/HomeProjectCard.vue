@@ -24,7 +24,7 @@ const src = computed(() => props.project[props.image ?? 'image'] ?? props.projec
           :href="`/projects/${project.slug}`"
         >
           <div class="home-project-img-wrap" :data-w-id="ids.wrap">
-            <img class="project-img" :data-w-id="ids.img" :alt="project.name" loading="lazy" :src="src" />
+            <SiteImg class="project-img" sizes="(max-width: 767px) 100vw, 50vw" :data-w-id="ids.img" :alt="project.name" loading="lazy" :src="src" />
           </div>
           <div class="home-project-content-block">
             <div class="home-project-name-text">{{ project.name }}</div>
