@@ -17,11 +17,11 @@
    Smaller number = sharper, bigger = blurrier, 0 = no blur at all.
    Try values between .3rem and 1.2rem. The second value is for phones (screens up to 600px wide). */
 :root {
-  --pt-blur:.04rem;
+  --pt-blur: .5rem;
 }
 @media (max-width: 600px) {
   :root {
-    --pt-blur: .4rem;
+    --pt-blur:  .5rem;
   }
 }
 

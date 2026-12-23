@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Page-to-page transition: the page content blurs and fades out, the next page blurs and fades
-// in. The whole page moves, navbar and footer included. Same look as Vue's page-enter / page-leave
+// in. Only the page content moves: the navbar and footer stay still. Same look as Vue's page-enter / page-leave
 // classes (blur, fade, 5px slide, 0.4s), but built for this site: every link here loads a whole
 // new page (Webflow's scripts need that), so Vue's router transitions would never run.
 //
@@ -12,9 +12,8 @@
 //
 // It does nothing for: new-tab clicks, downloads, other sites, the same page, the Portfolio
 // paging links, the back/forward buttons, and people with "reduce motion" switched on.
-// "The whole page" means everything inside .page-wrapper: navbar, sections and footer. To keep the
-// navbar and footer still, change `.page-wrapper > *` in the CSS below (4 places) to
-// `.page-wrapper > :not(.navbar):not(.footer-section)`.
+// The navbar and footer are left out by `:not(.navbar):not(.footer-section)` in the CSS below
+// (4 places). To include them again, change those selectors to `.page-wrapper > *`.
 //
 // To remove it, delete <PageTransition /> from app/app.vue.
 const FLAG = 'uo-arrive'
@@ -148,13 +147,13 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-/* Leaving (every direct child of .page-wrapper: navbar, sections, footer) */
-html[data-leave] .page-wrapper > * {
+/* Leaving (every section in .page-wrapper, except the navbar and footer) */
+html[data-leave] .page-wrapper > :not(.navbar):not(.footer-section) {
   animation: pt-leave .4s ease forwards;
 }
 
 /* Arriving: hidden from the first paint. If scripts never run, CSS shows the page after 3 s. */
-html[data-arrive] .page-wrapper > * {
+html[data-arrive] .page-wrapper > :not(.navbar):not(.footer-section) {
   opacity: 0;
   filter: blur(var(--pt-blur, .75rem));
   transform: translateY(5px);
@@ -162,7 +161,7 @@ html[data-arrive] .page-wrapper > * {
 }
 
 /* Arriving, page ready: fade in. Nothing is left on the elements once it has finished. */
-html[data-enter] .page-wrapper > * {
+html[data-enter] .page-wrapper > :not(.navbar):not(.footer-section) {
   animation: pt-enter .4s ease backwards;
 }
 
@@ -176,7 +175,7 @@ html[data-enter] .page-wrapper > * {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html[data-arrive] .page-wrapper > * {
+  html[data-arrive] .page-wrapper > :not(.navbar):not(.footer-section) {
     opacity: 1;
     filter: none;
     transform: none;
