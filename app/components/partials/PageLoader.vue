@@ -9,7 +9,7 @@
 //   fonts loaded), whichever is later. If scripts never run, CSS lifts it by itself at ~4.5 s.
 // - People with "reduce motion" switched on never see it.
 //
-// To remove it, delete <PageLoader /> from app/layouts/default.vue.
+// To remove it, delete <PageLoader /> from app/app.vue.
 // To see it again while testing: open a new private window, or clear this site's session storage.
 const FLAG = 'uo-intro'
 // ms after first paint when the logo has finished drawing (matches the CSS timings below)
@@ -28,18 +28,27 @@ useHead({
   ]
 })
 
-function unlockScroll() {
+const unlockScroll = () => {
   document.documentElement.style.removeProperty('overflow')
 }
 
-function lift() {
-  if (lifting.value) return
+const lift = () => {
+  if (lifting.value) {
+    return
+  }
   lifting.value = true
-  try { sessionStorage.setItem(FLAG, '1') } catch (e) { /* private mode: it just plays again next time */ }
+  try {
+    sessionStorage.setItem(FLAG, '1')
+  }
+  catch {
+    // private mode: it just plays again next time
+  }
 }
 
-function onAnimationEnd(e: AnimationEvent) {
-  if (e.target !== e.currentTarget || !e.animationName.startsWith('pl-lift')) return
+const onAnimationEnd = (e: AnimationEvent) => {
+  if (e.target !== e.currentTarget || !e.animationName.startsWith('pl-lift')) {
+    return
+  }
   unlockScroll()
   show.value = false
 }
@@ -56,7 +65,10 @@ onMounted(async () => {
   const firstPaint = performance.getEntriesByName('first-paint')[0]?.startTime ?? 0
   try {
     await Promise.all([nuxtApp.$webflowReady, document.fonts?.ready])
-  } catch (e) { /* never block the site on this */ }
+  }
+  catch {
+    // never block the site on this
+  }
   setTimeout(lift, Math.max(0, firstPaint + LOGO_DONE_MS - performance.now()))
 })
 
@@ -64,9 +76,9 @@ onBeforeUnmount(unlockScroll)
 </script>
 
 <template>
-  <div v-if="show" class="page-loader" :class="{ 'is-lifting': lifting }" aria-hidden="true" @animationend="onAnimationEnd">
+  <div v-if="show" aria-hidden="true" class="page-loader" :class="{ 'is-lifting': lifting }" @animationend="onAnimationEnd">
     <!-- Letter shapes are cut from the real wordmark, so the finished logo matches it exactly. -->
-    <svg class="page-loader-logo" viewBox="0 0 268.3 104" xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false">
+    <svg class="page-loader-logo" fill="currentColor" focusable="false" viewBox="0 0 268.3 104" xmlns="http://www.w3.org/2000/svg">
       <g class="pl-group">
         <g class="pl-ltr pl-u">
           <path d="M6.40332 24.3843H17.7915V62.9663C17.7915 66.2896 18.0752 68.6401 18.6426 70.0181C19.237 71.396 20.1961 72.5037 21.52 73.3413C22.8709 74.1519 24.492 74.5571 26.3833 74.5571C28.3827 74.5571 30.0983 74.0978 31.5303 73.1792C32.9893 72.2606 33.9889 71.0988 34.5293 69.6938C35.0967 68.2619 35.3804 65.5465 35.3804 61.5479V24.3843H46.7686V59.9268C46.7686 65.9248 46.4308 70.0856 45.7554 72.4092C45.0799 74.7327 43.783 76.9753 41.8647 79.1367C39.9735 81.2982 37.785 82.9058 35.2993 83.9595C32.8136 84.9862 29.9227 85.4995 26.6265 85.4995C22.3035 85.4995 18.5345 84.5133 15.3193 82.541C12.1312 80.5417 9.84814 78.056 8.47021 75.084C7.09229 72.085 6.40332 67.0326 6.40332 59.9268V24.3843Z" />

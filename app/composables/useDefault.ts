@@ -20,7 +20,7 @@ const defaults = {
     ogTitle: 'Ulo Obi Studio | Architecture & Interior Design',
     description: 'Ulo Obi Studio is an architecture and interior design studio in Lagos, Nigeria. Designing the heart of every space.',
     ogDescription: 'Designing the heart of every space. Architecture and interior design from Lagos, Nigeria.',
-    ogImage: '/og-image.png',
+    ogImage: 'https://cdn.prod.website-files.com/6af33cb574d003fde31441d8/6af8ff3ed7572e483ec47d6c_OG-light.png',
     twitterCard: 'summary_large_image'
   } as Parameters<typeof useSeoMeta>[0],
 
@@ -56,11 +56,4 @@ type DefaultKeys = keyof typeof defaults
 
 type DefaultValues = typeof defaults
 
-export const useDefault = <K extends DefaultKeys>(defaultName: K): DefaultValues[K] => {
-  // Social networks need the share image as a full link (https://yoursite.com/og-image.png)
-  if (defaultName === 'meta') {
-    const meta = defaults.meta as { ogImage?: string }
-    return { ...defaults.meta, ogImage: useAbsoluteUrl(String(meta.ogImage)) } as DefaultValues[K]
-  }
-  return defaults[defaultName]
-}
+export const useDefault = <K extends DefaultKeys>(defaultName: K): DefaultValues[K] => defaults[defaultName]
