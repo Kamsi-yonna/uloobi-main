@@ -70,7 +70,7 @@ The two Contact page forms (Quick message, Full project brief) go to Netlify For
 
 ## Hosting (Netlify)
 
-`netlify.toml` already holds the settings: it runs `pnpm generate`, publishes `.output/public`, and uses Node 24 with `APP_ENV=production`. Connect the GitHub repo in Netlify and every push to the main branch rebuilds the site.
+`netlify.toml` already holds the settings: it runs `pnpm generate`, publishes `dist` (on Netlify, Nuxt puts the site there instead of `.output/public`), and uses Node 24 with `APP_ENV=production`. Connect the GitHub repo in Netlify and every push to the main branch rebuilds the site.
 
 ## Where things are
 
