@@ -1,5 +1,6 @@
 <template>
   <PageLoader />
+  <PageTransition />
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>

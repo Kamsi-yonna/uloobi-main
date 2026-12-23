@@ -12,3 +12,21 @@
   text-align: inherit;
   cursor: zoom-in;
 }
+
+/* PAGE TRANSITION: how strong the blur is when pages fade in and out.
+   Smaller number = sharper, bigger = blurrier, 0 = no blur at all.
+   Try values between .3rem and 1.2rem. The second value is for phones (screens up to 600px wide). */
+:root {
+  --pt-blur:.04rem;
+}
+@media (max-width: 600px) {
+  :root {
+    --pt-blur: .4rem;
+  }
+}
+
+/* Keeps the nav button text from blinking while Webflow starts (the repeated :not(.x) only beat
+   Webflow's own hide rule, they do nothing else). */
+html.w-mod-js:not(.w-mod-ix3):not(.x):not(.x):not(.x):not(.x) .navbar.navbar.navbar.navbar .btn-text {
+  visibility: visible !important;
+}
