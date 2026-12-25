@@ -51,7 +51,7 @@
 <div class="footer-contact-block">
 <div class="footer-contact">
 <div>Navigate</div>
-<NavLink variant="footer" data-w-id="0b72e4bc-b1ee-5c7a-0853-41d271f9d110" to="/about" text="About" /><NavLink variant="footer" data-w-id="471a8852-fb56-07ef-50a6-57b44e01588a" to="/services" text="Services" /><NavLink variant="footer" data-w-id="36747ee2-ecd9-7c68-43b1-65176006943a" to="/portfolio" text="Portfolio" /><NavLink variant="footer" data-w-id="fb8b8b9a-a8a3-9f70-b592-6c748b22c163" to="/contact" text="Contact" />
+<NavLink variant="footer" data-w-id="0b72e4bc-b1ee-5c7a-0853-41d271f9d110" to="/about" text="About" /><NavLink variant="footer" data-w-id="471a8852-fb56-07ef-50a6-57b44e01588a" to="/services" text="Services" /><NavLink variant="footer" data-w-id="36747ee2-ecd9-7c68-43b1-65176006943a" to="/portfolio" text="Portfolio" />
 </div>
 <div class="footer-contact">
 <div>Connect</div>

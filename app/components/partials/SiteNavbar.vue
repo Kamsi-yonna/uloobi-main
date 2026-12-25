@@ -7,14 +7,14 @@
 </div>
 <nav class="nav-menu w-nav-menu" role="navigation">
 <div class="nav-menu-wrapper">
-<NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c0d" to="/" text="home" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c12" to="/about" text="ABOUT" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c17" to="/services">SERVICES<br />&zwj;</NavLink><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c20" to="/portfolio" text="PORTFOLIO" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c25" to="/contact" text="CONTACT" />
+<NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c0d" to="/" text="home" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c12" to="/about" text="ABOUT" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c17" to="/services">SERVICES<br />&zwj;</NavLink><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c20" to="/portfolio" text="PORTFOLIO" />
 </div>
 <div class="inner-dropdown-wrapper">
 <div class="inner-dropdown-block tablet">
 <div class="dropdown-menu-block">
 <div class="dropdown-menu-heading">Menu</div>
 <div class="dropdown-menu-list">
-<NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c2f" to="/" text="home" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c34" to="/about" text="about" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c39" to="/services">SERVICES<br />&zwj;</NavLink><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c42" to="/portfolio" text="PORTFOLIO" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c47" to="/contact" text="CONTACT" />
+<NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c2f" to="/" text="home" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c34" to="/about" text="about" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c39" to="/services">SERVICES<br />&zwj;</NavLink><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c42" to="/portfolio" text="PORTFOLIO" /><NavLink data-w-id="ea3e93cd-9195-9455-eaa1-caefcc376c47" to="/contact" text="LET'S TALK" />
 </div>
 </div>
 </div>
