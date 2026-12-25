@@ -40,6 +40,32 @@ html.w-mod-js:not(.w-mod-ix3):not(.x):not(.x):not(.x):not(.x) .navbar.navbar.nav
   font-weight: bold;
 }
 
+/* Upload field on the full project brief: replaces the browser's grey "Choose File" button */
+.contact-input-field[type="file"] {
+  font-size: 16px;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.contact-input-field[type="file"]::file-selector-button {
+  margin: 0 16px 0 0;
+  padding: 10px 20px;
+  font: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: .04em;
+  color: #4c0013;
+  background-color: transparent;
+  border: 1px solid #4c0013;
+  border-radius: 0;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease;
+}
+.contact-input-field[type="file"]:hover::file-selector-button,
+.contact-input-field[type="file"]:focus-visible::file-selector-button {
+  color: #fef8ef;
+  background-color: #4c0013;
+}
+
 /* Toasts: plain close button (no grey box) and easier to read small text */
 .z-\[55\] .btn-circle {
   align-self: flex-start;
